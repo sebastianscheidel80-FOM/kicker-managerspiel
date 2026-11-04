@@ -1,0 +1,114 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 8. Spieltag
+Union
+16. Platz
+1
+:
+1
+1
+:
+0
+Köln
+13. Platz
+
+FCU
+
+KOE
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Haberer
+Rechtsschuss, Skarke
+10'
+1
+:
+0
+1
+:
+1
+79'
+M. El Mala
+Linksschuss, Castro-Montes
+AUFSTELLUNG
+Rönnow3,0
+Haberer2,5
+van den Bosch3,5
+M. Friedrich3,0
+Köhn3,5
+R. Khedira2,5
+Schäfer4,0
+Aebischer3,5
+Imeri4,5
+Burcu4,5
+Skarke3,0
+Schwäbe3,0
+Sebulonsen4,0
+Schmied3,0
+Simpson-Pusey3,0
+Sosa3,5
+Okon-Engstler3,5
+Krauß2,5
+Maina4,5
+Johannesson5,0
+Bülter5,0
+S. El Mala4,0
+TRAINER
+Lustrinelli
+Wagner
+WECHSEL
+ Union
+Burke5,0
+61'
+Skarke3,0
+Kemlein4,0
+61'
+Imeri4,5
+Trimmel
+74'
+Haberer2,5
+Jeong
+74'
+Burcu4,5
+Latte Lath
+84'
+Aebischer3,5
+ Köln
+Castro-Montes3,5
+61'
+Sebulonsen4,0
+Moore5,0
+61'
+Johannesson5,0
+M. El Mala
+72'
+Maina4,5
+RESERVEBANK
+Raab (Tor), Querfeld, Rothe, Gray
+Zieler (Tor), Lochoshvili, Mensah, Heskey, Thielmann, Waldschmidt
+KARTEN
+ Union
+van den Bosch (3. Gelbe Karte)
+37'
+Imeri (1. Gelbe Karte)
+54'
+Kemlein (2. Gelbe Karte)
+76'
+Köhn (1. Gelbe Karte)
+77'
+ Köln
+Simpson-Pusey (2. Gelbe Karte)
+45' +1
+Okon-Engstler (2. Gelbe Karte)
+53'
+Maina (1. Gelbe Karte)
+69'

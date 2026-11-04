@@ -1,0 +1,116 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 8. Spieltag
+Bremen
+5. Platz
+2
+:
+0
+0
+:
+0
+Hoffenheim
+12. Platz
+
+SVW
+
+TSG
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Füllkrug
+Linksschuss, Hein
+57'
+1
+:
+0
+Dinkci
+Rechtsschuss, Grüll
+82'
+2
+:
+0
+AUFSTELLUNG
+Hein3,0
+Arthur2,5
+Pieper2,5
+Friedl3,0
+Deman3,5
+Reis3,0
+Regeer3,5
+Chuki3,5
+Weiser
+Grüll3,0
+Füllkrug2,5
+Baumann3,0
+Abraha3,0
+Kabak3,5
+Machida3,5
+M. Rots3,5
+Avdullahu3,0
+Kramaric4,0
+Burger3,0
+Asllani3,0
+Hlozek3,0
+Daghim4,0
+TRAINER
+Thioune
+Ilzer
+WECHSEL
+ Bremen
+Dinkci2,5
+16'
+Weiser
+Lynen
+73'
+Chuki3,5
+Schmetgens
+73'
+Deman3,5
+Stalmach
+90' +1
+Reis3,0
+Wojcik
+90' +1
+Füllkrug2,5
+ Hoffenheim
+Lemperle3,0
+60'
+Hlozek3,0
+Zor
+87'
+Kramaric4,0
+Fields
+87'
+Asllani3,0
+Lenz
+87'
+Avdullahu3,0
+Lässig
+90' +1
+M. Rots3,5
+RESERVEBANK
+A. Schlager (Tor), Itten, Njinmah, Quetant
+L. Philipp (Tor), Bernardo, Gjasula, Hencke
+KARTEN
+ Bremen
+Friedl (1. Gelbe Karte)
+60'
+Arthur (2. Gelbe Karte)
+90' +2
+Regeer (2. Gelbe Karte)
+90' +2
+ Hoffenheim
+Sportdirektor Pajduch (1. Gelbe Karte)
+88'
+Volz (1. Gelbe Karte)
+88'

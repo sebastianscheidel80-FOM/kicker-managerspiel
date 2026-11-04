@@ -274,3 +274,18 @@ def test_schema_breites_layout_ohne_teamueberschriften():
     assert tore == {("Fabio Silva", "Guirassy"), ("F. Nmecha", "Beier"), ("F. Nmecha", "Sabitzer")}
     nmecha = next(s for s in sp.spieler if s.name == "F. Nmecha")
     assert nmecha.tore == 2
+
+
+def test_tippfehler_in_letzter_zeile_gehoert_zum_block():
+    """8. Spieltag, Daniel: „(Asslani)“ als letzte Zeile hinter „Romulo“ – ein reiner Tippfehler-Treffer
+    direkt am Blockende darf nicht als Kommentar verworfen werden. „Ciao Mania“ nach der Leerzeile schon."""
+    b = basis_bauen()
+    b.spieler["Hoffenheim:Asllani"] = Spieler("Hoffenheim:Asllani", "Asllani", "Hoffenheim", Position("STU"), "Thomas")
+    b.aliase["Hoffenheim:Asllani"] = _aliase_fuer("Asllani", "Asllani Fisnik", "Asllani")
+    b.aliase_tolerant["Hoffenheim:Asllani"] = _aliase_tolerant_fuer("Asllani", "Asllani Fisnik", "Asllani")
+    # wie aus einer HTML-Mail: Leerzeilen zwischen den Namen
+    text = "Atubolu\n\n(Kau Santos)\n\n\nAnton\n\nMedina\n\nQuansah\n\n(Coufal)\n\n\nAvdullahu\n\nPetkov\n\nM. Eggestein\n\nPrömel\n\nEl Aynaoui\n\n(Grönbaek)\n\n\nSchick\n\nUndav \n\n(Asslani)\n\n\nCiao Mania\n"
+    a, zu, ign, warn, fehler = aufstellung_aus_text(text, "Thomas", b, 8)
+    assert fehler == []
+    assert [s.split(":")[1] for s in a.bank] == ["Kaua Santos", "Coufal", "Grönbaek", "Asllani"]
+    assert "Ciao Mania" in ign and "(Asslani)" not in ign

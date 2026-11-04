@@ -1,0 +1,123 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 8. Spieltag
+Bayern
+1. Platz
+2
+:
+2
+1
+:
+0
+Dortmund
+2. Platz
+
+FCB
+
+BVB
+
+INFO
+SCHEMA
+ANALYSE
+EINZELKRITIK
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Laimer
+Rechtsschuss, Olise
+38'
+1
+:
+0
+1
+:
+1
+60'
+Guirassy
+Linksschuss, Chukwuemeka
+Upamecano
+Rechtsschuss, Kane
+66'
+2
+:
+1
+2
+:
+2
+89'
+Fabio Silva
+Rechtsschuss, Karetsas
+BESONDERE VORKOMMNISSE
+
+Kane schießt Handelfmeter an die Latte (56.)
+
+AUFSTELLUNG
+Urbig3,0
+Laimer2,0
+Upamecano2,5
+M.-J. Kim3,5
+Davies2,5
+Kimmich3,0
+Pavlovic4,5
+Olise3,5
+Saibari3,5
+Gnabry4,0
+Kane4,0
+Kobel2,0
+Gadou3,0
+Anton3,5
+N. Schlotterbeck3,0
+Svensson3,5
+J. Veerman3,0
+Bellingham2,5
+F. Nmecha4,5
+Beier4,5
+Chukwuemeka3,0
+Guirassy2,5
+TRAINER
+Danks
+Kovac
+WECHSEL
+ Bayern
+Brown4,0
+29'
+Saibari3,5
+Stanisic3,0
+31'
+Gnabry4,0
+Karl
+84'
+Olise3,5
+ Dortmund
+Sabitzer
+67'
+Chukwuemeka3,0
+Karetsas
+67'
+Beier4,5
+Fabio Silva
+76'
+F. Nmecha4,5
+Ryerson
+87'
+Gadou3,0
+Inacio
+87'
+Bellingham2,5
+RESERVEBANK
+Ulreich (Tor), Boey, H. Ito, Tah, Bischof, Binder
+A. Meyer (Tor), Bensebaini, Mane, Nwaneri
+KARTEN
+ Bayern
+Stanisic (1. Gelbe Karte)
+53'
+Laimer (2. Gelbe Karte)
+74'
+ Dortmund
+Bellingham (3. Gelbe Karte)
+6'

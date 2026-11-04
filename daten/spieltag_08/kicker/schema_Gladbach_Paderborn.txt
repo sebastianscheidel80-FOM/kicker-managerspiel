@@ -1,0 +1,99 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 8. Spieltag
+M’gladbach
+18. Platz
+0
+:
+0
+0
+:
+0
+Paderborn
+14. Platz
+
+BMG
+
+SCP
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Fehlanzeige
+AUFSTELLUNG
+Batz2,0
+Hashioka3,5
+Sander3,0
+Chiarodia3,5
+Scally3,0
+Uno3,5
+Neuhaus4,0
+Ullrich4,0
+Hack3,5
+Mohya2,5
+Machino4,0
+Noll2,0
+ter Horst3,0
+Scheller3,0
+Hansen2,5
+Curda3,0
+Castaneda3,0
+Obermair3,5
+Baack2,5
+Vidovic3,5
+Pieringer4,0
+Marino4,0
+TRAINER
+Blessin
+Kettemann
+WECHSEL
+ M’gladbach
+Lidberg
+69'
+Machino4,0
+Kühn
+77'
+Hack3,5
+Itakura
+77'
+Neuhaus4,0
+Castrop
+77'
+Mohya2,5
+ Paderborn
+S. Tigges4,0
+52'
+Pieringer4,0
+Götze
+68'
+ter Horst3,0
+Ulrich
+68'
+Baack2,5
+Philippe
+85'
+Marino4,0
+RESERVEBANK
+Olschowsky (Tor), Herold, Konoplia, Nguefack, Stöger
+Schubert (Tor), Lippmann, Müller, Sticker, Zeitler
+KARTEN
+ M’gladbach
+Hashioka (1. Gelbe Karte)
+41'
+Chiarodia (1. Gelbe Karte)
+50'
+ Paderborn
+Baack (1. Gelbe Karte)
+29'
+Scheller (2. Gelbe Karte)
+84'
+Ulrich (2. Gelbe Karte)
+90' +1

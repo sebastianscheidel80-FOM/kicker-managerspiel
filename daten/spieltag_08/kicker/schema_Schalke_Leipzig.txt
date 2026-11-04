@@ -1,0 +1,107 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 8. Spieltag
+Schalke
+17. Platz
+0
+:
+2
+0
+:
+1
+Leipzig
+4. Platz
+
+S04
+
+RBL
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+0
+:
+1
+37'
+Nusa (Elfmeter)
+Rechtsschuss, Romulo
+0
+:
+2
+78'
+Romulo
+Rechtsschuss, Nusa
+AUFSTELLUNG
+Karius2,0
+T. Becker4,5
+Katic4,0
+Kurucay3,5
+V. Becker4,0
+Tanaka4,5
+Ayhan3,5
+Adamu5,0
+Karaman4,0
+Aouchiche4,5
+H.-C. Hwang4,0
+Vandevoordt3,0
+Henrichs4,0
+Orban3,0
+Lukeba2,0
+Raum3,0
+El Aynaoui2,0
+Reitz4,0
+Banzuzi3,0
+Gruda3,5
+Romulo3,0
+Nusa2,0
+TRAINER
+Muslic
+Demichelis
+WECHSEL
+ Schalke
+Ljubicic4,0
+57'
+Adamu5,0
+Dzeko
+68'
+Ayhan3,5
+Dina Ebimbe
+83'
+T. Becker4,5
+Lasme
+83'
+H.-C. Hwang4,0
+ Leipzig
+Baumgartner2,5
+61'
+Reitz4,0
+Gomis
+76'
+Gruda3,5
+R. Baku
+76'
+Henrichs4,0
+Bakayoko
+85'
+Romulo3,0
+Seiwald
+86'
+Banzuzi3,0
+RESERVEBANK
+Ke. Müller (Tor), Siebeking (Tor), Gashi, Porath, Ndiaye
+Nyland (Tor), Finkgräfe, Koné, Nkunku
+KARTEN
+ Schalke
+T. Becker (1. Gelbe Karte)
+51'
+Aouchiche (1. Gelbe Karte)
+86'
+ Leipzig

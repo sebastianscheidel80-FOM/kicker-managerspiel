@@ -264,6 +264,26 @@ def _erkenne(text: str, kader: list[Spieler], basis: Spielerbasis) -> tuple[list
         return [], [z.strip() for z in zeilen if z.strip()]
     erste, letzte = min(exakt_je_zeile), max(exakt_je_zeile)
 
+    # Blockgrenzen um die jeweils nächste nicht-leere Zeile erweitern, wenn sie nur aus Tippfehler-Treffern
+    # besteht („(Asslani)“ als letzte Zeile der Abgabe, 8. Spieltag Daniel). HTML-Mails liefern zwischen
+    # den Namen Leerzeilen, deshalb zählt die nächste Zeile mit Inhalt; Kommentare bleiben außen vor.
+    def naechste_inhaltszeile(nr: int, schritt: int) -> int:
+        nr += schritt
+        while 0 <= nr < len(zeilen) and not zeilen[nr].strip():
+            nr += schritt
+        return nr
+
+    def nur_tolerante_treffer(nr: int) -> bool:
+        if nr < 0 or nr >= len(zeilen) or nr in kommentare:
+            return False
+        g, uebrig = scan(nr, zeilen[nr], tolerant=True)
+        return bool(g) and not uebrig
+
+    while nur_tolerante_treffer(naechste_inhaltszeile(letzte, +1)):
+        letzte = naechste_inhaltszeile(letzte, +1)
+    while nur_tolerante_treffer(naechste_inhaltszeile(erste, -1)):
+        erste = naechste_inhaltszeile(erste, -1)
+
     # Pass 2: innerhalb des Blocks tolerant, Rest als unbekannt/ignoriert
     for nr, z in enumerate(zeilen):
         if not z.strip():

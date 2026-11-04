@@ -371,8 +371,11 @@ def bestimme_elf(a: Aufstellung, daten: Spieltagsdaten, index: dict[str, Spieler
         # Nicht berücksichtigte Reservespieler, wenn auf der Position überhaupt etwas zu entscheiden war
         if stamm_raus or any(s["kat"] != 1 for s in st):
             for r in reserve_raus:
-                grund = "hat keine Note" if r["kat"] == 2 else "nicht eingesetzt"
-                zeilen.append(f"  Ersatz {r['j']} {r['name']} ({pos.value}) {grund} – übersprungen.")
+                if r["kat"] == 1:
+                    zeilen.append(f"  Ersatz {r['j']} {r['name']} ({pos.value}) hat eine Note, aber alle Plätze sind belegt – nicht benötigt.")
+                else:
+                    grund = "hat keine Note" if r["kat"] == 2 else "nicht eingesetzt"
+                    zeilen.append(f"  Ersatz {r['j']} {r['name']} ({pos.value}) {grund} – übersprungen.")
         # Hat die Kategorie gegen die Abgabereihenfolge entschieden? (z. B. Kurzeinsatz hinten bleibt, ohne Einsatz vorn fliegt)
         if any(s["kat"] == 2 and t["kat"] == 3 and s["i"] > t["i"] for s in st if s in drin for t in stamm_raus):
             zeilen.insert(0, f"{pos.value}: Plätze nach Kategorie gefüllt (Note → Kurzeinsatz → ohne Einsatz), erst innerhalb einer Kategorie nach Abgabereihenfolge.")

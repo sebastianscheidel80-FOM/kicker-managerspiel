@@ -1,0 +1,130 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 8. Spieltag
+Frankfurt
+8. Platz
+3
+:
+1
+1
+:
+1
+HSV
+15. Platz
+
+SGE
+
+HSV
+
+INFO
+SCHEMA
+ANALYSE
+EINZELKRITIK
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Omari (Eigentor)
+Rechtsschuss, Chaibi
+10'
+1
+:
+0
+1
+:
+1
+14'
+Moffi
+Linksschuss, Grönbaek
+Onyedika
+Linksschuss, Brassier
+47'
+2
+:
+1
+Ebnoutalib
+Linksschuss, Uzun
+69'
+3
+:
+1
+AUFSTELLUNG
+Atubolu2,5
+Baum3,0
+R. Koch2,5
+Brassier4,5
+Kosugi4,5
+Onyedika3,0
+Aseko3,5
+Doan4,5
+Uzun2,0
+Chaibi2,5
+Ebnoutalib2,5
+Heuer Fernandes5,0
+Nandja5,5
+Torunarigha5,5
+Omari4,5
+Möller Wolfe4,5
+Sambi Lokonga5,0
+Muheim5,0
+Lemke4,0
+Adeline5,0
+Grönbaek4,0
+Moffi4,5
+TRAINER
+Hütter
+Polzin
+WECHSEL
+ Frankfurt
+Knauff3,5
+46'
+Kosugi4,5
+Burkardt
+74'
+Ebnoutalib2,5
+M. Götze
+90'
+Aseko3,5
+Ilicevic
+90' +3
+Uzun2,0
+ HSV
+El Ouahdi4,0
+63'
+Lemke4,0
+Daka4,0
+63'
+Moffi4,5
+Rössing-Lelesiit
+80'
+Adeline5,0
+Amoako
+80'
+Sambi Lokonga5,0
+Stange
+88'
+Grönbaek4,0
+RESERVEBANK
+Kaua Santos (Tor), Chandler, Collins, Maluze, Amaimouni-Echghouyab
+Tangvik (Tor), Bissi-Mouelle, Jatta, Pherai
+KARTEN
+ Frankfurt
+Baum (2. Gelbe Karte)
+85'
+Hütter (1. Gelbe Karte)
+90'
+R. Koch (1. Gelbe Karte)
+90' +8
+ HSV
+Nandja (3. Gelbe Karte)
+33'
+Adeline (1. Gelbe Karte)
+69'
+Omari (2. Gelbe Karte)
+76'
+Stange (2. Gelbe Karte)
+90' +8

@@ -1,0 +1,118 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 8. Spieltag
+Augsburg
+10. Platz
+1
+:
+2
+1
+:
+0
+Freiburg
+3. Platz
+
+FCA
+
+SCF
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Gregoritsch
+Linksschuss, Ibrahimovic
+18'
+1
+:
+0
+1
+:
+1
+66'
+Matanovic
+Rechtsschuss, Goto
+1
+:
+2
+85'
+Irié
+Kopfball, Grifo
+AUFSTELLUNG
+Dahmen3,5
+Keitel4,0
+Gouweleeuw3,5
+Matsima4,5
+Fellhauer4,0
+Massengo4,0
+Rieder3,5
+Behrens4,5
+Kade5,0
+Ibrahimovic2,5
+Gregoritsch2,0
+Backhaus3,0
+Kübler4,0
+Ginter4,0
+Lienhart3,5
+Makengo3,5
+M. Eggestein3,0
+Engelhardt3,5
+Beste4,0
+Y. Suzuki5,0
+Scherhant5,0
+Höler5,0
+TRAINER
+Baum
+Schuster
+WECHSEL
+ Augsburg
+Ribeiro
+76'
+Gregoritsch2,0
+Kömür
+76'
+Kade5,0
+M. Wolf
+83'
+Massengo4,0
+Claude-Maurice
+83'
+Ibrahimovic2,5
+Ogundu
+88'
+Keitel4,0
+ Freiburg
+Matanovic2,5
+46'
+Höler5,0
+Goto3,0
+62'
+Y. Suzuki5,0
+Grifo3,0
+62'
+Scherhant5,0
+Rosenfelder
+76'
+Kübler4,0
+Irié
+83'
+Beste4,0
+RESERVEBANK
+Labrovic (Tor), Seol, Husic, Schnitzer
+Huth (Tor), Günter, A. Jung, Osterhage
+KARTEN
+ Augsburg
+ Freiburg
+M. Eggestein (2. Gelbe Karte)
+53'
+Ginter (2. Gelbe Karte)
+83'
+Grifo (1. Gelbe Karte)
+90' +1
