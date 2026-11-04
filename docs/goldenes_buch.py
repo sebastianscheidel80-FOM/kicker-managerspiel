@@ -12,7 +12,7 @@ from pathlib import Path
 HIER = Path(__file__).resolve().parent
 FOTO = HIER / "versteigerung_2026_archiv.jpg"      # erzeugt mit docs/foto_altern.py aus dem Original-Foto
 AUSGABE = HIER / "Das_Goldene_Buch_2026-27.pdf"
-VERSION, DATUM, DATUM_LANG = "1.5", "22.09.2026", "22. September 2026"
+VERSION, DATUM, DATUM_LANG = "1.6", "04.11.2026", "4. November 2026"
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 
@@ -247,8 +247,8 @@ story += para("abgabe", "Die Abgabe",
               "Die Aufstellung wird per E-Mail an die Runde geschickt, vor Anpfiff des ersten Spiels des Spieltags. "
               "Meist ist das der Freitagabend; der Spielplan kennt aber auch Dienstage und Samstage, und das Buch "
               "kennt sie auch. Wer am Freitag ohne Spieler des Freitagsspiels abgibt, darf bis Samstag 15:30 Uhr nachbessern.",
-              "Die Reihenfolge der Namen ist Teil der Aufstellung. Sie entscheidet, wer bei mehreren Ausfällen "
-              f"am längsten drin bleibt (§ {N['mehr_ausfaelle']}) und in welcher Reihenfolge die Bank befragt wird (§ {N['nachruecken']}).",
+              "Die Reihenfolge der Namen ist Teil der Aufstellung. Sie entscheidet innerhalb einer Kategorie, wer einen "
+              f"Platz bekommt und wer entfällt (§ {N['nachruecken']} und § {N['mehr_ausfaelle']}).",
               "Ob eine Mail rechtzeitig kam, prüft vorerst Sebastian. Das Tool merkt sich die Sendezeit trotzdem. "
               "Für immer.")
 story += para("fehlend", "Fehlende oder ungültige Aufstellung",
@@ -256,45 +256,51 @@ story += para("fehlend", "Fehlende oder ungültige Aufstellung",
               "gültige Aufstellung des Managers weiter. Das Tool vermerkt das im Report, damit alle es sehen.")
 story += para("tippfehler", "Der Tippfehler",
               "Ein Name, der keinem Spieler des eigenen Kaders zugeordnet werden kann, gilt als Stammspieler ohne "
-              "Einsatz: Der zuerst gelistete Ersatzspieler derselben Position rückt nach. Rückt niemand nach, bleibt "
-              "der Platz mit Strafnote 5,5 in der Wertung, und bei einem Torwart- oder Abwehrplatz zusätzlich mit den "
+              f"Einsatz (Kategorie 3 nach § {N['nachruecken']}). Bleibt der Platz in der Wertung, zählt er "
+              "mit Strafnote 5,5, und bei einem Torwart- oder Abwehrplatz zusätzlich mit den "
               "höchsten Gegentoren, die an diesem Spieltag ein Verein kassiert hat, plus ein Strafgegentor; beim Torwart "
               "alles doppelt.",
               "Ein nicht zuordenbarer Ersatzspieler entfällt ersatzlos. Schreibt sorgfältig.")
 
 # ---------------------------------------------------------------- Viertes Buch
 story += buch("Viertes Buch – Die gewertete Elf", "Von Noten, Nachrückern und der Fünfeinhalb")
-story += para("nachruecken", "Die Nachrückregel",
-              "Gewertet werden Spieler, die eine kicker-Note erhalten. Hat ein Stammspieler keine Note, rückt der "
-              "zuerst gelistete Ersatzspieler derselben kicker-Position nach, sofern er eine Note hat. Hat er keine, "
-              "wird der nächste derselben Position befragt. Ein Ersatzspieler rückt höchstens einmal nach; der "
-              "Ersatztorwart rückt nur für den Torwart nach, auch wenn er der beste Mann des Spieltags war.",
-              "Hat kein Ersatzspieler der Position eine Note, kommt es darauf an, ob gespielt wurde, nicht ob benotet: "
-              "Hatte der Stammspieler null Minuten, rückt der zuerst gelistete Ersatzspieler derselben Position nach, "
-              "der zwar eingesetzt wurde, aber keine Note bekam. Er erhält die Note 5,5, seine Tore, Vorlagen und die "
-              "Gegentore seines Vereins zählen, und ein Strafgegentor gibt es nicht, denn er war ja da. Ersatzspieler, "
-              "die nicht gespielt haben, werden übersprungen.",
-              "Hat der Stammspieler selbst kurz gespielt und keine Note bekommen, bleibt er drin. Bei gleichem Status "
-              "geht der Stammspieler vor – so entschieden im Oktober 2013 im Fall Robben gegen Ronny, und so bleibt es.")
-story += para("mehr_ausfaelle", "Mehr Ausfälle als Ersatz",
-              "Fehlen auf einer Position mehr Stammspieler, als Ersatzspieler nachrücken können, gilt: Wer weiter vorn "
-              "in der Abgabe steht, ist wichtiger und bleibt am längsten drin. Ersetzt wird also von hinten nach vorn – "
-              "der zuletzt genannte Stammspieler ohne Note bekommt den ersten Nachrücker, der davor genannte den "
-              f"nächsten. Wer keinen mehr bekommt, bekommt § {N['strafnote']}.",
-              "Beispiel: Abwehr Legat, Nowotny, Helmer, auf der Bank Kohr. Fallen Legat und Helmer aus, ersetzt Kohr "
-              "den Helmer, und Legat bleibt mit der 5,5 und den Gegentoren seines Vereins in der Wertung. Wer Legat "
-              "vorn aufstellt, hat gesagt, dass er ihn behalten will.")
+story += para("nachruecken", "Die Auffüllregel",
+              "Jede taktische Position wird für sich betrachtet: ein Platz im Tor, drei in der Abwehr, fünf im "
+              "Mittelfeld, zwei im Sturm. Alle Spieler, die ein Manager für die Position genannt hat – erst die "
+              "Stammspieler, dahinter die Ersatzspieler, jeweils in der Reihenfolge der Abgabe –, werden in drei "
+              "Kategorien einsortiert: erstens Spieler mit kicker-Note, zweitens Spieler, die gespielt haben, aber keine "
+              "Note bekamen, drittens Spieler ohne Einsatz, egal ob sie im Kader standen oder zu Hause auf dem Sofa saßen.",
+              "Dann wird stumpf aufgefüllt: erst alle aus der ersten Kategorie in Abgabereihenfolge, reichen sie nicht, "
+              "die zweite Kategorie in Abgabereihenfolge, zuletzt die dritte. Wer keinen Platz mehr bekommt, entfällt "
+              "ersatzlos – ohne Strafnote, ohne Strafgegentor, und seine Tore zählen nicht, so schön sie waren. "
+              "Ein Wer-ersetzt-wen gibt es nicht mehr; wenn der Report einen Ersatzspieler einem Stammspieler zuordnet, "
+              "ist das Anschauung, nicht Regel. Der Ersatztorwart füllt nur den Torwartplatz, auch wenn er der beste "
+              "Mann des Spieltags war.",
+              "Daraus folgt alles, was früher einzeln geregelt war: Ein Ersatzspieler mit Note geht vor jedem "
+              "Stammspieler ohne Note. Ein Ersatzspieler mit Kurzeinsatz geht vor einem Stammspieler ohne Einsatz. "
+              "Haben Stammspieler und Ersatzspieler denselben Status, bleibt der Stammspieler, weil er in der Abgabe "
+              "vorne steht – so entschieden im Oktober 2013 im Fall Robben gegen Ronny, und so bleibt es. Es kommt "
+              "darauf an, ob gespielt wurde, nicht ob benotet.")
+story += para("mehr_ausfaelle", "Mehrere Stammspieler ohne Note",
+              "Fehlen auf einer Position mehrere Stammspieler, entscheidet zuerst die Kategorie und erst dann die "
+              "Abgabe: Wer gar nicht gespielt hat, entfällt vor dem, der kurz gespielt hat – auch wenn er in der "
+              "Abgabe weiter vorne steht. Innerhalb derselben Kategorie bleibt der zuerst genannte am längsten drin, "
+              "denn wer vorne steht, ist dem Manager wichtiger.",
+              "Beispiel aus dem 6. Spieltag: Mittelfeld Amiri, Burger, Grönbaek, Karl, Leweling, auf der Bank Reitz. "
+              "Burger blieb ohne Einsatz auf der Bank, Grönbaek kam in der 78. Minute ohne Note, Reitz hat eine Note. Benotet "
+              "sind Amiri, Karl, Leweling und Reitz – vier Plätze. Den fünften bekommt Grönbaek mit 5,5. Burger entfällt. "
+              "Hätte Grönbaek getroffen, zählte das Tor.")
 story += para("strafnote", "Die Strafnote",
-              "Kann niemand nachrücken, bleibt der Stammspieler ohne Note in der Wertung und erhält die Note 5,5. "
-              "Sie ist schlechter als fast alles, was der kicker vergibt, und genau so ist sie gemeint.",
+              "Wer ohne Note einen Platz bekommt, steht mit der Note 5,5 in der Wertung. Sie ist schlechter als fast "
+              "alles, was der kicker vergibt, und genau so ist sie gemeint.",
               "Hat der Spieler gespielt, aber keine Note bekommen (Kurzeinsatz), zählen seine Tore, Vorlagen und die "
               "Gegentore seines Vereins trotzdem. Ein Tor in der 88. Minute ohne Note ist also kein verlorenes Tor.",
               "Hat der Spieler null Minuten gespielt – nicht im Kader, nicht eingewechselt –, zählen für einen Torwart "
               "oder Abwehrspieler die Gegentore seines Vereins plus ein Strafgegentor; beim Torwart alles doppelt. "
               "Wer einen Verletzten aufstellt, verteidigt mit ihm.")
 story += para("nur_elf", "Nur die Elf zählt",
-              "In allen Kategorien zählen ausschließlich die elf gewerteten Spieler. Ein Ersatzspieler, der nicht "
-              "nachgerückt ist, mag drei Tore geschossen haben; für die Runde hat er auf der Bank gesessen.")
+              "In allen Kategorien zählen ausschließlich die elf gewerteten Spieler. Ein Ersatzspieler, der keinen "
+              "Platz bekommen hat, mag drei Tore geschossen haben; für die Runde hat er auf der Bank gesessen.")
 
 # ---------------------------------------------------------------- Fünftes Buch
 story += buch("Fünftes Buch – Die Wertung", "Fünf Kategorien, sechs Ränge, dreißig Punkte")
@@ -397,7 +403,8 @@ _tab = tabelle(
      ["1.2", "09.09.2026", "Nachrücker in Abgabereihenfolge, Strafgegentor bei null Minuten, Tippfehler-Regel, letzte gültige Aufstellung, Elfmeter und Eigentor, Spieltagssiege, Auswertungstool"],
      ["1.3", "10.09.2026", "Spieltagssiege als Tiebreaker, Nachholspiele, Vorlage beim Elfmeter nach kicker"],
      ["1.4", "11.09.2026", "Auf Zuruf der Runde: Ersatz bei mehreren Ausfällen von hinten nach vorn (Wolfgang); eingesetzter Ersatz ohne Note rückt für null Minuten nach (Martin, Präzedenzfall Robben/Ronny 2013); Winter in 50.000er-Schritten; Jugendspieler, Geheimversteigerung, Draft; Superlord-Chronik"],
-     ["1.5", "22.09.2026", "Jugendspieler zum exakten Vorjahrespreis (höchstens 900.000 Euro, Andreas); neuer Paragraf Einsatz und Auszahlung: ein Euro je Spieltag, halbe-halbe zwischen Spieltagssiegern und Meisterschaftstopf, 50/30/20, Kassenwart Martin (Andreas, Wolfgang, Martin)"]],
+     ["1.5", "22.09.2026", "Jugendspieler zum exakten Vorjahrespreis (höchstens 900.000 Euro, Andreas); neuer Paragraf Einsatz und Auszahlung: ein Euro je Spieltag, halbe-halbe zwischen Spieltagssiegern und Meisterschaftstopf, 50/30/20, Kassenwart Martin (Andreas, Wolfgang, Martin)"],
+     ["1.6", "04.11.2026", "Die Auffüllregel: je Position werden die Plätze in der Reihenfolge Note, Kurzeinsatz, ohne Einsatz gefüllt, innerhalb einer Kategorie nach Abgabe; wer keinen Platz bekommt, entfällt ersatzlos (Martin, nach 25 Jahren Auswertung). Gilt ab dem 8. Spieltag"]],
     [18 * mm, 24 * mm, 128 * mm])
 story.append(KeepTogether([_tab, Spacer(1, 4 * mm),
                            P("Gegeben zu Zeiten des zweiten Spieltags, im Jahr des Herrn 2026, unter dem Siegel der Formation.", st_small)]))

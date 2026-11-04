@@ -1,4 +1,4 @@
-"""Regel-Engine des Kicker-Managerspiels (REGELN_1.md v1.3).
+"""Regel-Engine des Kicker-Managerspiels (REGELN_1.md v1.6).
 
 Reine Logik: kennt keine Dateien, keine Oberfläche, keine kicker-Seite.
 Eingabe sind Spieler (Spielerbasis), Aufstellungen und Spieltagsdaten,
@@ -6,9 +6,10 @@ Ausgabe ist ein vollständig nachvollziehbares Ergebnis mit Protokoll.
 
 Ablauf je Spieltag (werte_spieltag):
   1. Aufstellung prüfen (Formation 3-5-2, Zugehörigkeit, Bank).
-  2. Gewertete Elf bestimmen: Stammspieler mit Note zählen selbst; ohne Note
-     rückt der zuerst gelistete Ersatzspieler derselben kicker-Position mit
-     Note nach (Aufstellungsreihenfolge); sonst Strafnote 5,5.
+  2. Gewertete Elf bestimmen (Auffüllregel v1.6): je Position werden die
+     Plätze in der Reihenfolge benotet → Kurzeinsatz ohne Note → ohne Einsatz
+     gefüllt, innerhalb einer Kategorie nach Abgabereihenfolge (Stamm vor
+     Reserve); wer ohne Note im Platz steht, bekommt die Strafnote 5,5.
   3. Fünf Kategorien je Manager berechnen (Roh- und gewichtete Werte).
   4. Rangpunkte 6-5-4-3-2-1 je Kategorie mit Gleichstandsteilung.
   5. Spieltagssumme, Platz, Spieltagssieg (bei Gleichstand geteilt).
@@ -247,123 +248,137 @@ def pruefe_aufstellung(a: Aufstellung, index: dict[str, Spieler], spieltag: Opti
 # ---------------------------------------------------------------------------
 
 def bestimme_elf(a: Aufstellung, daten: Spieltagsdaten, index: dict[str, Spieler], regeln: Regelwerk = REGELN_2026_27) -> tuple[list[GewerteterPlatz], list[str], list[str]]:
-    """Wendet die Nachrückregel an. Liefert (elf, protokoll, warnungen)."""
+    """Bestimmt die gewertete Elf nach der Auffüllregel (REGELN_1.md v1.6, Goldenes Buch § 15).
+
+    Je Position werden die Plätze der Formation in drei Kategorien gefüllt:
+      1 benotet · 2 eingesetzt ohne Note (Kurzeinsatz) · 3 ohne Einsatz
+    Erst alle aus Kategorie 1 in Abgabereihenfolge (Stammspieler vor Reservespielern),
+    dann Kategorie 2, zuletzt Kategorie 3. Wer keinen Platz bekommt, entfällt ersatzlos.
+    Kategorie 2 im Platz: Note 5,5, Tore/Vorlagen/Gegentore zählen, kein Strafgegentor.
+    Kategorie 3 im Platz: Note 5,5, bei TOR/ABW Strafgegentor (siehe berechne_werte).
+    Ein eingerückter Reservespieler wird für Report und Website dem Stammspieler
+    zugeordnet, dessen Platz er einnimmt (schlechteste Kategorie, zuletzt genannt zuerst).
+    Liefert (elf, protokoll, warnungen); die Elf behält die Aufstellungsreihenfolge.
+    """
     protokoll: list[str] = []
     warnungen: list[str] = []
-    verbraucht: set[str] = set()
-    elf: list[GewerteterPlatz] = []
 
-    def daten_von(sid: str) -> tuple[Spielerdaten, bool]:
+    def daten_von(sid: str, sp: Optional[Spieler], reserve: bool) -> tuple[Spielerdaten, bool]:
         d = daten.spieler.get(sid)
         if d is None:
-            return Spielerdaten(None, eingesetzt=None), True
+            if sp is not None:
+                wer = f"Ersatzspieler {sp.name}" if reserve else sp.name
+                warnungen.append(f"Keine kicker-Daten für {wer} ({sp.verein}) erfasst – als „keine Note“ und „nicht eingesetzt“ behandelt.")
+            return Spielerdaten(None, eingesetzt=False), True
         return d, False
 
-    # Durchgang 1: Stammspieler mit Note stehen fest; Ausfälle merken.
-    # Die Elf behält die Aufstellungsreihenfolge, deshalb Platzhalter je Startplatz.
-    plaetze: list[Optional[GewerteterPlatz]] = [None] * len(a.start)
-    ausfaelle: list[tuple[int, Position, str, Optional[Spieler], Spielerdaten, bool]] = []
+    def kategorie(d: Spielerdaten, sp: Optional[Spieler]) -> int:
+        if d.hat_note:
+            return 1
+        if d.eingesetzt is True:
+            return 2
+        if d.eingesetzt is None and sp is not None:
+            warnungen.append(f"Für {sp.name} ist nicht erfasst, ob er eingesetzt wurde – als 0 Minuten behandelt.")
+        return 3
+
+    # Kandidaten einsammeln: Stammspieler (reserve=False, Index in der Abgabe) und Reservespieler (Bankplatz 1-basiert)
+    stamm: list[dict] = []
     for i, sid in enumerate(a.start):
         pos = _pos_von(sid, index)
         name = _name_von(sid, index)
-
         if ist_unbekannt(sid):
             sp, d, fehlen = None, Spielerdaten(None, eingesetzt=False), False
             protokoll.append(f"{pos.value} „{name}“: Name nicht zuordenbar – gilt als Stammspieler ohne Einsatz.")
         else:
             sp = index[sid]
-            d, fehlen = daten_von(sid)
-            if fehlen:
-                warnungen.append(f"Keine kicker-Daten für {sp.name} ({sp.verein}) erfasst – als „keine Note“ und „nicht eingesetzt“ behandelt.")
-
-        if d.hat_note:
-            plaetze[i] = GewerteterPlatz(pos, sp, name, Herkunft.STAMM, note=d.note, eingesetzt=True,
-                                         tore=d.tore, vorlagen=d.vorlagen, edt=d.edt, daten_fehlen=fehlen)
-        else:
-            ausfaelle.append((i, pos, name, sp, d, fehlen))
-
-    # Durchgang 2: Ausfälle in umgekehrter Aufstellungsreihenfolge bedienen (v1.4):
-    # der zuletzt genannte Stammspieler bekommt den ersten Nachrücker, wer weiter vorn steht, bleibt am längsten drin.
-    protokoll_ausfaelle: dict[int, list[str]] = {}
-    for i, pos, name, sp, d, fehlen in reversed(ausfaelle):
-        zeilen: list[str] = []
-        protokoll_ausfaelle[i] = zeilen
-
-        eingesetzt = d.eingesetzt
-        if sp is not None and eingesetzt is None:
-            warnungen.append(f"Für {sp.name} ist nicht erfasst, ob er eingesetzt wurde – als 0 Minuten behandelt.")
-            eingesetzt = False
-
-        # Kandidaten auf der Bank: gleiche Position, nicht verbraucht, bekannt
-        kandidaten: list[tuple[int, Spieler, Spielerdaten]] = []
-        for j, bid in enumerate(a.bank):
-            if ist_unbekannt(bid) or bid in verbraucht:
-                continue
-            bsp = index[bid]
-            if bsp.position != pos:
-                continue
-            bd, bfehlen = daten_von(bid)
-            if bfehlen:
-                warnungen.append(f"Keine kicker-Daten für Ersatzspieler {bsp.name} ({bsp.verein}) erfasst – als „keine Note“ und „nicht eingesetzt“ behandelt.")
-            kandidaten.append((j + 1, bsp, bd))
-
-        # Stufe 1: erster gelisteter Ersatz mit Note
-        nachruecker = next(((j, bsp, bd) for j, bsp, bd in kandidaten if bd.hat_note), None)
-        if nachruecker is not None:
-            j, bsp, bd = nachruecker
-            verbraucht.add(bsp.id)
-            plaetze[i] = GewerteterPlatz(pos, bsp, bsp.name, Herkunft.NACHRUECKER, ersetzt=sp, bankplatz=j,
-                                         note=bd.note, eingesetzt=True, tore=bd.tore, vorlagen=bd.vorlagen, edt=bd.edt)
-            zeilen.append(f"{pos.value} {name}: keine Note → {bsp.name} rückt nach (Bank {j}).")
-            for k, ksp, kd in kandidaten:
-                if k < j:
-                    zeilen.append(f"  Ersatz {k} {ksp.name} ({pos.value}) hat keine Note – übersprungen.")
+            d, fehlen = daten_von(sid, sp, reserve=False)
+        stamm.append(dict(i=i, pos=pos, name=name, sp=sp, d=d, fehlen=fehlen, kat=kategorie(d, sp)))
+    reserve: list[dict] = []
+    for j, bid in enumerate(a.bank, 1):
+        if ist_unbekannt(bid):
             continue
+        sp = index[bid]
+        d, fehlen = daten_von(bid, sp, reserve=True)
+        reserve.append(dict(j=j, pos=sp.position, name=sp.name, sp=sp, d=d, fehlen=fehlen, kat=kategorie(d, sp)))
 
-        # Stufe 2 (v1.4): Stammspieler mit 0 Minuten → erster gelisteter Ersatz, der eingesetzt wurde, aber keine Note hat
-        if not eingesetzt:
-            nachruecker = next(((j, bsp, bd) for j, bsp, bd in kandidaten if bd.eingesetzt is True), None)
-            if nachruecker is not None:
-                j, bsp, bd = nachruecker
-                verbraucht.add(bsp.id)
-                plaetze[i] = GewerteterPlatz(pos, bsp, bsp.name, Herkunft.NACHRUECKER, ersetzt=sp, bankplatz=j,
-                                             note=regeln.strafnote, strafnote=True, eingesetzt=True,
-                                             tore=bd.tore, vorlagen=bd.vorlagen, edt=False)
-                zusatz = ""
-                if bd.tore or bd.vorlagen:
-                    zusatz = f"; Kurzeinsatz: {bd.tore} Tor(e), {bd.vorlagen} Vorlage(n) zählen"
-                zeilen.append(f"{pos.value} {name}: nicht eingesetzt, kein Ersatz-{pos.value} mit Note → {bsp.name} rückt mit Kurzeinsatz nach (Bank {j}), Note {note_text(regeln.strafnote)}, kein Strafgegentor{zusatz}.")
-                for k, ksp, kd in kandidaten:
-                    if k < j:
-                        zeilen.append(f"  Ersatz {k} {ksp.name} ({pos.value}) nicht eingesetzt – übersprungen.")
-                if bd.edt:
-                    warnungen.append(f"{bsp.name} steht ohne Note in der Elf des Tages – wird ignoriert.")
-                continue
+    KAT_TEXT = {1: "benotet", 2: "Kurzeinsatz ohne Note", 3: "ohne Einsatz"}
+    plaetze: list[Optional[GewerteterPlatz]] = [None] * len(a.start)
 
-        # Strafnote: niemand kann nachrücken
-        herkunft = Herkunft.UNBEKANNT if sp is None else Herkunft.STRAFNOTE
-        plaetze[i] = GewerteterPlatz(pos, sp, name, herkunft, note=regeln.strafnote, strafnote=True, eingesetzt=eingesetzt,
-                                     tore=d.tore, vorlagen=d.vorlagen, edt=False, daten_fehlen=fehlen)
+    def platz_stamm(s: dict) -> GewerteterPlatz:
+        d, sp = s["d"], s["sp"]
+        if s["kat"] == 1:
+            return GewerteterPlatz(s["pos"], sp, s["name"], Herkunft.STAMM, note=d.note, eingesetzt=True,
+                                   tore=d.tore, vorlagen=d.vorlagen, edt=d.edt, daten_fehlen=s["fehlen"])
         if d.edt:
-            warnungen.append(f"{name} steht ohne Note in der Elf des Tages – wird ignoriert.")
-        if sp is None:
-            zeilen.append(f"{pos.value} „{name}“: kein Ersatz-{pos.value} mit Note oder Einsatz → Strafnote {note_text(regeln.strafnote)}.")
-        elif eingesetzt:
-            zusatz = ""
-            if d.tore or d.vorlagen:
-                zusatz = f"; Kurzeinsatz: {d.tore} Tor(e), {d.vorlagen} Vorlage(n) zählen"
-            zeilen.append(f"{pos.value} {name}: keine Note, kein Ersatz-{pos.value} mit Note → Strafnote {note_text(regeln.strafnote)}{zusatz}.")
-        else:
-            zeilen.append(f"{pos.value} {name}: nicht eingesetzt, kein Ersatz-{pos.value} mit Note oder Einsatz → Strafnote {note_text(regeln.strafnote)}" + (", Strafgegentor" if regeln.strafgegentor and regeln.faktor_gegentore(pos) else "") + ".")
-        for k, ksp, kd in kandidaten:
-            zeilen.append(f"  Ersatz {k} {ksp.name} ({pos.value}) {'hat keine Note' if kd.eingesetzt else 'nicht eingesetzt'} – übersprungen.")
+            warnungen.append(f"{s['name']} steht ohne Note in der Elf des Tages – wird ignoriert.")
+        herkunft = Herkunft.UNBEKANNT if sp is None else Herkunft.STRAFNOTE
+        return GewerteterPlatz(s["pos"], sp, s["name"], herkunft, note=regeln.strafnote, strafnote=True,
+                               eingesetzt=(s["kat"] == 2), tore=d.tore, vorlagen=d.vorlagen, edt=False, daten_fehlen=s["fehlen"])
 
-    # Protokoll in Aufstellungsreihenfolge ausgeben, mit Hinweis auf die Bedienreihenfolge
-    ausfall_positionen = [pos for _, pos, *_ in ausfaelle]
-    if any(ausfall_positionen.count(p) > 1 for p in set(ausfall_positionen)):
-        protokoll.append("Mehrere Ausfälle auf einer Position: Nachrücker werden in umgekehrter Aufstellungsreihenfolge vergeben (zuletzt genannter zuerst).")
-    for i, *_ in ausfaelle:
-        protokoll.extend(protokoll_ausfaelle[i])
+    def platz_reserve(r: dict, ersetzt: Optional[Spieler]) -> GewerteterPlatz:
+        d = r["d"]
+        if r["kat"] == 1:
+            return GewerteterPlatz(r["pos"], r["sp"], r["name"], Herkunft.NACHRUECKER, ersetzt=ersetzt, bankplatz=r["j"],
+                                   note=d.note, eingesetzt=True, tore=d.tore, vorlagen=d.vorlagen, edt=d.edt, daten_fehlen=r["fehlen"])
+        if d.edt:
+            warnungen.append(f"{r['name']} steht ohne Note in der Elf des Tages – wird ignoriert.")
+        return GewerteterPlatz(r["pos"], r["sp"], r["name"], Herkunft.NACHRUECKER, ersetzt=ersetzt, bankplatz=r["j"],
+                               note=regeln.strafnote, strafnote=True, eingesetzt=(r["kat"] == 2),
+                               tore=d.tore, vorlagen=d.vorlagen, edt=False, daten_fehlen=r["fehlen"])
+
+    for pos, n in FORMATION.items():
+        st = [s for s in stamm if s["pos"] == pos]
+        rs = [r for r in reserve if r["pos"] == pos]
+        # Auffüllen: Kategorie vor Abgabereihenfolge, Stammspieler vor Reservespielern
+        pool = sorted(st + rs, key=lambda x: (x["kat"], 1 if "j" in x else 0, x["i"] if "i" in x else x["j"]))
+        drin, raus = pool[:n], pool[n:]
+        stamm_raus = sorted((s for s in raus if "i" in s), key=lambda s: (-s["kat"], -s["i"]))   # schlechteste zuerst
+        reserve_drin = sorted((r for r in drin if "j" in r), key=lambda r: (r["kat"], r["j"]))   # beste zuerst
+        reserve_raus = [r for r in raus if "j" in r]
+        zeilen: list[str] = []
+
+        for s in drin:
+            if "i" in s:
+                plaetze[s["i"]] = platz_stamm(s)
+        for r, s in zip(reserve_drin, stamm_raus):
+            plaetze[s["i"]] = platz_reserve(r, s["sp"])
+            if r["kat"] == 1:
+                zeilen.append(f"{pos.value} {s['name']}: {KAT_TEXT[s['kat']]} → {r['name']} rückt nach (Bank {r['j']}).")
+            else:
+                zusatz = ""
+                if r["d"].tore or r["d"].vorlagen:
+                    zusatz = f"; Kurzeinsatz: {r['d'].tore} Tor(e), {r['d'].vorlagen} Vorlage(n) zählen"
+                zeilen.append(f"{pos.value} {s['name']}: {KAT_TEXT[s['kat']]} → {r['name']} rückt mit Kurzeinsatz nach (Bank {r['j']}), Note {note_text(regeln.strafnote)}, kein Strafgegentor{zusatz}.")
+        for r in reserve_drin[len(stamm_raus):]:
+            # nur bei unvollständiger Formation möglich: Reservespieler füllt einen leeren Platz
+            plaetze.append(platz_reserve(r, None))
+            zeilen.append(f"{pos.value}: {r['name']} füllt einen freien Platz (Bank {r['j']}).")
+
+        # Stammspieler, die ohne Note im Platz bleiben
+        for s in st:
+            if s["kat"] == 1 or s not in drin:
+                continue
+            if s["sp"] is None:
+                zeilen.append(f"{pos.value} „{s['name']}“: kein Ersatz-{pos.value} mit Note oder Einsatz → Strafnote {note_text(regeln.strafnote)}.")
+            elif s["kat"] == 2:
+                zusatz = ""
+                if s["d"].tore or s["d"].vorlagen:
+                    zusatz = f"; Kurzeinsatz: {s['d'].tore} Tor(e), {s['d'].vorlagen} Vorlage(n) zählen"
+                zeilen.append(f"{pos.value} {s['name']}: Kurzeinsatz ohne Note, kein Ersatz-{pos.value} mit Note → Strafnote {note_text(regeln.strafnote)}{zusatz}.")
+            else:
+                zeilen.append(f"{pos.value} {s['name']}: ohne Einsatz, kein Ersatz-{pos.value} mit Note oder Einsatz → Strafnote {note_text(regeln.strafnote)}"
+                              + (", Strafgegentor" if regeln.strafgegentor and regeln.faktor_gegentore(pos) else "") + ".")
+        # Nicht berücksichtigte Reservespieler, wenn auf der Position überhaupt etwas zu entscheiden war
+        if stamm_raus or any(s["kat"] != 1 for s in st):
+            for r in reserve_raus:
+                grund = "hat keine Note" if r["kat"] == 2 else "nicht eingesetzt"
+                zeilen.append(f"  Ersatz {r['j']} {r['name']} ({pos.value}) {grund} – übersprungen.")
+        # Hat die Kategorie gegen die Abgabereihenfolge entschieden? (z. B. Kurzeinsatz hinten bleibt, ohne Einsatz vorn fliegt)
+        if any(s["kat"] == 2 and t["kat"] == 3 and s["i"] > t["i"] for s in st if s in drin for t in stamm_raus):
+            zeilen.insert(0, f"{pos.value}: Plätze nach Kategorie gefüllt (Note → Kurzeinsatz → ohne Einsatz), erst innerhalb einer Kategorie nach Abgabereihenfolge.")
+        elif len([s for s in st if s["kat"] != 1]) > 1:
+            zeilen.insert(0, f"{pos.value}: mehrere Stammspieler ohne Note – innerhalb derselben Kategorie bleibt der zuerst genannte am längsten drin.")
+        protokoll.extend(zeilen)
 
     elf = [p for p in plaetze if p is not None]
     return elf, protokoll, warnungen

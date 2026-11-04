@@ -66,7 +66,8 @@ def test_1_ersatz_rueckt_nach():
 # ---------------------------------------------------------------------------
 # Testfall 2: Zwei Stamm-ABW ohne Note, nur ein Ersatz-ABW
 #             → der zuletzt genannte wird ersetzt, der zuerst genannte bleibt mit 5,5
-#             (v1.4, umgekehrte Aufstellungsreihenfolge – Wolfgangs Fall Legat/Helmer)
+#             (v1.4 umgekehrte Aufstellungsreihenfolge – Wolfgangs Fall Legat/Helmer;
+#              v1.6 Auffüllregel: gleiche Kategorie, Abgabereihenfolge entscheidet)
 # ---------------------------------------------------------------------------
 def test_2_zwei_ausfaelle_ein_ersatz():
     index, aufst = zwei_manager()
@@ -84,7 +85,7 @@ def test_2_zwei_ausfaelle_ein_ersatz():
     assert sum(1 for q in erg.manager["A"].elf if q.strafnote) == 1
     # Reihenfolge der Elf bleibt die Aufstellungsreihenfolge: Nachrücker steht auf dem Platz des Ersetzten
     assert ids(erg, "A")[:4] == ["A_tor1", "A_abw1", "A_e1", "A_abw3"]
-    assert any("umgekehrter Aufstellungsreihenfolge" in z for z in erg.manager["A"].protokoll)
+    assert any("innerhalb derselben Kategorie bleibt der zuerst genannte am längsten drin" in z for z in erg.manager["A"].protokoll)
 
 
 def test_2b_drei_ausfaelle_zwei_ersatz_von_hinten():
@@ -186,7 +187,66 @@ def test_3_zweiter_ersatz_rueckt_nach():
     p = platz(erg, "A", "A_e2")
     assert p.herkunft == Herkunft.NACHRUECKER and p.ersetzt.id == "A_abw3" and p.bankplatz == 2
     assert "A_e1" not in ids(erg, "A")
-    assert any("Ersatz 1 A e1 (ABW) hat keine Note – übersprungen" in z for z in erg.manager["A"].protokoll)
+    assert any("Ersatz 1 A e1 (ABW) nicht eingesetzt – übersprungen" in z for z in erg.manager["A"].protokoll)
+
+
+# ---------------------------------------------------------------------------
+# Testfälle 2g–2i (v1.6, Martins Auffüllregel): Plätze je Position in der Reihenfolge
+#             Note → Kurzeinsatz ohne Note → ohne Einsatz füllen, innerhalb einer
+#             Kategorie nach Abgabereihenfolge (Stamm vor Reserve). Skizze Martin, 21.10.2026.
+# ---------------------------------------------------------------------------
+def test_2g_fall_a_reserve_mit_kurzeinsatz_vor_reserve_ohne_einsatz():
+    """Fall A: Stamm B ohne Einsatz; Reserve F ohne Einsatz, Reserve G Kurzeinsatz mit Tor → G rutscht für B rein, Tor zählt."""
+    index = {**kader("A", bank=[Position.MIT, Position.MIT, Position.STU]), **kader("B")}
+    aufst = [aufstellung("A"), aufstellung("B")]
+    d = daten(index)
+    setze(d, "A_mit2", note=None, eingesetzt=False)                  # B: ohne Einsatz
+    setze(d, "A_e1", note=None, eingesetzt=False)                    # F: ohne Einsatz
+    setze(d, "A_e2", note=None, eingesetzt=True, tore=1)             # G: Kurzeinsatz, keine Note, 1 Tor
+
+    erg = werte_spieltag(aufst, d, index)
+    g = platz(erg, "A", "A_e2")
+    assert g.herkunft == Herkunft.NACHRUECKER and g.ersetzt.id == "A_mit2" and g.bankplatz == 2
+    assert g.note == F(5.5) and g.tore == 1 and g.strafgegentore == 0
+    assert "A_mit2" not in ids(erg, "A") and "A_e1" not in ids(erg, "A")
+    assert erg.manager["A"].werte[Kategorie.TORE] == 1
+
+
+def test_2h_fall_b_stamm_mit_kurzeinsatz_bleibt_stamm_ohne_einsatz_fliegt():
+    """Fall B: Stamm B ohne Einsatz (vorn), Stamm C Kurzeinsatz mit Tor (dahinter), Reserve G mit Note
+    → G kommt für B, C bleibt mit 5,5 und seinem Tor drin – die Kategorie schlägt die Abgabereihenfolge."""
+    index, aufst = zwei_manager()
+    d = daten(index)
+    setze(d, "A_mit2", note=None, eingesetzt=False)                  # B: ohne Einsatz
+    setze(d, "A_mit3", note=None, eingesetzt=True, tore=1)           # C: Kurzeinsatz, keine Note, 1 Tor
+    setze(d, "A_e2", note=2.5)                                       # G: Reserve-MIT mit Note
+
+    erg = werte_spieltag(aufst, d, index)
+    g = platz(erg, "A", "A_e2")
+    assert g.herkunft == Herkunft.NACHRUECKER and g.ersetzt.id == "A_mit2" and g.note == F(2.5)
+    c = platz(erg, "A", "A_mit3")
+    assert c.herkunft == Herkunft.STRAFNOTE and c.note == F(5.5) and c.tore == 1 and c.eingesetzt is True
+    assert "A_mit2" not in ids(erg, "A")
+    assert erg.manager["A"].werte[Kategorie.TORE] == 1
+    assert ids(erg, "A")[4:9] == ["A_mit1", "A_e2", "A_mit3", "A_mit4", "A_mit5"]
+    assert any("Plätze nach Kategorie gefüllt" in z for z in erg.manager["A"].protokoll)
+
+
+def test_2i_martins_beispiel_sechster_spieltag():
+    """Mittelfeld Amiri, Burger (ohne Einsatz), Grönbaek (Kurzeinsatz), Karl, Leweling | Reitz (Note):
+    benotet Amiri, Karl, Leweling, Reitz → vier Plätze; Grönbaek bekommt den fünften mit 5,5; Burger entfällt."""
+    index, aufst = zwei_manager()
+    d = daten(index)
+    setze(d, "A_mit2", note=None, eingesetzt=False)                  # Burger
+    setze(d, "A_mit3", note=None, eingesetzt=True)                   # Grönbaek
+    setze(d, "A_e2", note=6.0)                                       # Reitz
+
+    erg = werte_spieltag(aufst, d, index)
+    assert platz(erg, "A", "A_e2").ersetzt.id == "A_mit2"
+    groenbaek = platz(erg, "A", "A_mit3")
+    assert groenbaek.herkunft == Herkunft.STRAFNOTE and groenbaek.note == F(5.5) and groenbaek.eingesetzt is True
+    assert "A_mit2" not in ids(erg, "A")
+    assert sum(1 for q in erg.manager["A"].elf if q.strafnote) == 1
 
 
 # ---------------------------------------------------------------------------
