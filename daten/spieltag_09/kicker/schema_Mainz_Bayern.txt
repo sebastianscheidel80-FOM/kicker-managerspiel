@@ -1,0 +1,119 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 9. Spieltag
+Mainz
+12. Platz
+1
+:
+2
+0
+:
+1
+Bayern
+1. Platz
+INFO
+SCHEMA
+ANALYSE
+EINZELKRITIK
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+0
+:
+1
+14'
+Kimmich
+Rechtsschuss, Kane
+0
+:
+2
+57'
+Karl
+Rechtsschuss, Kane
+P. Tietz
+Kopfball, Hollerbach
+90'
++3
+1
+:
+2
+AUFSTELLUNG
+ Mainz
+Zentner3,0
+da Costa4,5
+Gruber3,5
+Potulski3,0
+Caci3,5
+Kai. Sano3,5
+Widmer3,5
+Amiri3,5
+J.-S. Lee4,5
+Königsdörffer5,0
+Becker5,0
+ Bayern
+Neuer3,0
+Laimer2,0
+Upamecano2,0
+Tah3,5
+Stanisic4,0
+Kimmich2,0
+Pavlovic3,0
+Olise3,5
+Karl2,5
+Brown4,0
+Kane2,5
+TRAINER
+ Mainz
+Fischer
+ Bayern
+Danks
+WECHSEL
+ Mainz
+P. Tietz3,0
+63'
+Königsdörffer5,0
+Nebel4,0
+63'
+J.-S. Lee4,5
+Hollerbach
+68'
+Becker5,0
+Nakuzola
+69'
+Widmer3,5
+Martel
+82'
+Caci3,5
+ Bayern
+Urbig3,0
+45'
+Neuer3,0
+Bischof
+67'
+Karl2,5
+Davies
+67'
+Stanisic4,0
+H. Ito
+86'
+Laimer2,0
+Boey
+86'
+Kimmich2,0
+RESERVEBANK
+ Mainz
+Schwolow (Tor), Bell, Kawasaki, Maloney
+ Bayern
+Ulreich (Tor), M.-J. Kim, Binder
+KARTEN
+ Mainz
+Hoffmann (1. Gelbe Karte)
+45'
+ Bayern
+Laimer (3. Gelbe Karte)
+76'

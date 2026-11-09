@@ -1,0 +1,119 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 9. Spieltag
+Freiburg
+3. Platz
+2
+:
+0
+0
+:
+0
+Union
+16. Platz
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+R. Khedira (Eigentor)
+Linksschuss, Beste
+55'
+1
+:
+0
+Y. Suzuki
+Rechtsschuss, Scherhant
+67'
+2
+:
+0
+BESONDERE VORKOMMNISSE
+
+Rönnow hält Foulelfmeter von Grifo (84.)
+
+AUFSTELLUNG
+ Freiburg
+Backhaus3,0
+Treu3,0
+Ginter3,0
+Lienhart3,0
+Makengo2,5
+M. Eggestein3,0
+Engelhardt3,0
+Beste2,5
+Y. Suzuki2,0
+Scherhant2,5
+Matanovic3,5
+ Union
+Rönnow2,0
+Haberer5,0
+van den Bosch4,0
+M. Friedrich3,5
+Köhn4,0
+R. Khedira4,5
+Schäfer5,0
+Aebischer5,0
+Imeri5,5
+Burcu4,5
+Skarke4,5
+TRAINER
+ Freiburg
+Schuster
+ Union
+Lustrinelli
+WECHSEL
+ Freiburg
+Goto
+68'
+Matanovic3,5
+Grifo
+68'
+Scherhant2,5
+Osterhage
+76'
+Engelhardt3,0
+Höler
+85'
+Y. Suzuki2,0
+Kübler
+85'
+Treu3,0
+ Union
+Jeong5,0
+46'
+Imeri5,5
+Burke4,5
+46'
+Skarke4,5
+Ilic
+69'
+Burcu4,5
+Güther
+77'
+Aebischer5,0
+Rothe
+85'
+Köhn4,0
+RESERVEBANK
+ Freiburg
+F. Müller (Tor), Günter, Rosenfelder, Irié
+ Union
+Raab (Tor), Querfeld, Trimmel, Latte Lath
+KARTEN
+ Freiburg
+Matanovic (1. Gelbe Karte)
+2'
+Engelhardt (2. Gelbe Karte)
+27'
+ Union
+van den Bosch (4. Gelbe Karte)
+19'
+Jeong (1. Gelbe Karte)
+89'

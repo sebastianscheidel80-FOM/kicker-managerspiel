@@ -1,0 +1,101 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 9. Spieltag
+Stuttgart
+8. Platz
+1
+:
+0
+1
+:
+0
+Bremen
+6. Platz
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Mittelstädt
+Linksschuss, Prömel
+7'
+1
+:
+0
+AUFSTELLUNG
+ Stuttgart
+Seimen3,0
+Jaquez3,0
+Chabot2,5
+Hendriks3,0
+Mittelstädt2,0
+Prömel2,5
+Spalt3,0
+Leweling3,0
+El Khannouss3,0
+Führich3,0
+Undav4,5
+ Bremen
+Hein2,5
+Arthur4,0
+Pieper3,5
+Friedl3,5
+Deman4,5
+Lynen4,0
+Regeer3,5
+Reis4,5
+Dinkci4,0
+Grüll4,0
+Füllkrug4,0
+TRAINER
+ Stuttgart
+Hoeneß
+ Bremen
+Thioune
+WECHSEL
+ Stuttgart
+Jeltsch3,0
+55'
+Jaquez3,0
+Nartey4,0
+64'
+El Khannouss3,0
+Tiago Tomas4,5
+65'
+Leweling3,0
+Demirovic
+83'
+Führich3,0
+Karazor
+83'
+Spalt3,0
+ Bremen
+Njinmah
+67'
+Grüll4,0
+Chuki
+67'
+Lynen4,0
+Itten
+86'
+Dinkci4,0
+RESERVEBANK
+ Stuttgart
+Bredlow (Tor), Al-Dakhil, Assignon, Pejcinovic
+ Bremen
+A. Schlager (Tor), Schmetgens, Stark, Wojcik, Stalmach, Quetant
+KARTEN
+ Stuttgart
+ Bremen
+Füllkrug (1. Gelbe Karte)
+24'
+Deman (2. Gelbe Karte)
+45'
+Grüll (2. Gelbe Karte)
+53'

@@ -1,0 +1,128 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 9. Spieltag
+Paderborn
+13. Platz
+2
+:
+2
+1
+:
+1
+Frankfurt
+10. Platz
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+0
+:
+1
+23'
+Burkardt
+Linksschuss, Chaibi
+Obermair
+Rechtsschuss, Müller
+45'
+1
+:
+1
+Pieringer (Elfmeter)
+Rechtsschuss, Pieringer
+73'
+2
+:
+1
+2
+:
+2
+90'
++3
+Burkardt
+Rechtsschuss, Atubolu
+AUFSTELLUNG
+ Paderborn
+Noll3,0
+ter Horst4,0
+Scheller3,5
+Hansen3,0
+Curda3,5
+Baack3,0
+Castaneda2,5
+Obermair3,0
+Müller3,5
+Vidovic4,0
+Marino3,5
+ Frankfurt
+Atubolu2,5
+Knauff4,5
+R. Koch3,5
+Brassier5,0
+Baum4,5
+Onyedika3,5
+Aseko4,0
+Doan4,0
+Uzun4,0
+Chaibi2,5
+Burkardt2,0
+TRAINER
+ Paderborn
+Kettemann
+ Frankfurt
+Hütter
+WECHSEL
+ Paderborn
+Zeitler3,0
+46'
+Vidovic4,0
+Pieringer2,5
+65'
+Müller3,5
+Lippmann4,0
+65'
+Obermair3,0
+Philippe
+74'
+Marino3,5
+S. Tigges
+89'
+Zeitler
+ Frankfurt
+Collins4,0
+46'
+Knauff4,5
+O. Höjlund3,5
+46'
+Aseko4,0
+Ebnoutalib4,0
+64'
+Uzun4,0
+Ilicevic4,0
+64'
+Doan4,0
+Arrhov
+85'
+Onyedika3,5
+RESERVEBANK
+ Paderborn
+Schubert (Tor), Götze, Sticker, Ulrich
+ Frankfurt
+Kaua Santos (Tor), Chandler, Maluze, Pimpong
+KARTEN
+ Paderborn
+Zeitler (1. Gelbe Karte)
+80'
+Kettemann (1. Gelbe Karte)
+90' +3
+ Frankfurt
+Baum
+75'
+Collins (2. Gelbe Karte)
+86'

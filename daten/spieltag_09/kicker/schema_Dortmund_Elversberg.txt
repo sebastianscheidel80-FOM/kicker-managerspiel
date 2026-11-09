@@ -1,0 +1,124 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 9. Spieltag
+Dortmund
+2. Platz
+2
+:
+1
+0
+:
+0
+Elversberg
+7. Platz
+INFO
+SCHEMA
+ANALYSE
+EINZELKRITIK
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+F. Nmecha
+Rechtsschuss, Fabio Silva
+55'
+1
+:
+0
+F. Nmecha
+Rechtsschuss, Beier
+71'
+2
+:
+0
+2
+:
+1
+81'
+Futkeu
+Rechtsschuss, Le Joncour
+AUFSTELLUNG
+ Dortmund
+Kobel2,5
+Gadou3,5
+Anton2,5
+N. Schlotterbeck3,0
+Svensson3,5
+J. Veerman2,5
+Bellingham3,5
+F. Nmecha2,0
+Karetsas3,0
+Chukwuemeka3,0
+Fabio Silva3,0
+ Elversberg
+Kristof2,0
+Sirch4,0
+Pinckert3,0
+Rohr2,5
+La. Günther3,0
+Keidel4,5
+Poreba4,0
+L. Petkov3,0
+Onyeka3,0
+Krattenmacher2,5
+Mokwa4,0
+TRAINER
+ Dortmund
+Kovac
+ Elversberg
+Wagner
+WECHSEL
+ Dortmund
+Beier3,5
+34'
+Chukwuemeka3,0
+Bensebaini
+67'
+Gadou3,5
+Ryerson
+67'
+Karetsas3,0
+Sabitzer
+86'
+Bellingham3,5
+Nwaneri
+86'
+Fabio Silva3,0
+ Elversberg
+Le Joncour4,0
+37'
+Pinckert3,0
+Campbell
+67'
+Onyeka3,0
+Futkeu
+78'
+Krattenmacher2,5
+Mickelson
+78'
+Sirch4,0
+Adam
+78'
+La. Günther3,0
+RESERVEBANK
+ Dortmund
+A. Meyer (Tor), Reggiani, Albert, Inacio
+ Elversberg
+Boss (Tor), Condé, Schmahl, Schnellbacher
+KARTEN
+ Dortmund
+F. Nmecha (2. Gelbe Karte)
+22'
+Fabio Silva (1. Gelbe Karte)
+60'
+Anton (2. Gelbe Karte)
+76'
+ Elversberg
+Wagner (1. Gelbe Karte)
+59'
+La. Günther (2. Gelbe Karte)
+65'

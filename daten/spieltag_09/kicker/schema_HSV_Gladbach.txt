@@ -1,0 +1,125 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 9. Spieltag
+HSV
+11. Platz
+3
+:
+1
+1
+:
+1
+M’gladbach
+18. Platz
+INFO
+SCHEMA
+ANALYSE
+EINZELKRITIK
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Muheim
+Linksschuss, Sambi Lokonga
+11'
+1
+:
+0
+1
+:
+1
+44'
+Scally
+Linksschuss
+Nandja
+Rechtsschuss, Grönbaek
+60'
+2
+:
+1
+Grönbaek
+Rechtsschuss
+70'
+3
+:
+1
+AUFSTELLUNG
+ HSV
+Heuer Fernandes3,0
+Nandja3,0
+Bornauw3,5
+Omari4,5
+El Ouahdi3,5
+Sambi Lokonga1,5
+Muheim3,5
+Möller Wolfe3,0
+Adeline3,0
+Grönbaek1,5
+Daka3,5
+ M’gladbach
+Batz2,0
+Itakura6,0
+Sander4,0
+Chiarodia3,5
+Scally3,5
+Uno4,0
+Neuhaus3,5
+Ullrich4,0
+Hack3,5
+Mohya3,5
+Machino4,5
+TRAINER
+ HSV
+Polzin
+ M’gladbach
+Blessin
+WECHSEL
+ HSV
+Rössing-Lelesiit3,0
+63'
+Nandja3,0
+Moffi4,0
+63'
+Adeline3,0
+Amoako
+80'
+Sambi Lokonga1,5
+Poulsen
+80'
+Grönbaek1,5
+Bissi-Mouelle
+89'
+Bornauw3,5
+ M’gladbach
+Diks4,0
+56'
+Hack3,5
+Castrop
+81'
+Uno4,0
+Honorat
+81'
+Machino4,5
+Lidberg
+81'
+Ullrich4,0
+RESERVEBANK
+ HSV
+Tangvik (Tor), Lemke, Torunarigha, Stange
+ M’gladbach
+Olschowsky (Tor), Herold, Konoplia, Nguefack, Stöger
+KARTEN
+ HSV
+Sambi Lokonga (3. Gelbe Karte)
+76'
+Omari (3. Gelbe Karte)
+90' +3
+ M’gladbach
+Itakura
+49'
+Castrop (1. Gelbe Karte)
+90' +2

@@ -1,0 +1,131 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 9. Spieltag
+Köln
+15. Platz
+1
+:
+2
+0
+:
+1
+Leverkusen
+5. Platz
+INFO
+SCHEMA
+ANALYSE
+EINZELKRITIK
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+0
+:
+1
+7'
+Aleix Garcia
+Rechtsschuss
+0
+:
+2
+86'
+Schick
+Linksschuss, Maza
+S. El Mala
+Rechtsschuss, M. El Mala
+90'
++2
+1
+:
+2
+AUFSTELLUNG
+ Köln
+Schwäbe1,5
+Sebulonsen4,5
+Schmied4,0
+Simpson-Pusey3,0
+Sosa4,0
+Okon-Engstler4,0
+Krauß3,0
+Maina4,5
+Moore5,0
+Bülter4,0
+S. El Mala3,5
+ Leverkusen
+Flekken3,0
+Quansah3,5
+Tapsoba4,5
+Medina3,0
+Miguel3,5
+Aleix Garcia2,0
+E. Fernandez2,5
+Moreira5,0
+Tillman4,0
+Maza2,0
+Schick2,5
+TRAINER
+ Köln
+Wagner
+ Leverkusen
+Martinez
+WECHSEL
+ Köln
+Heskey
+74'
+Maina4,5
+Johannesson
+74'
+Krauß3,0
+M. El Mala
+74'
+Bülter4,0
+Castro-Montes
+84'
+Sebulonsen4,5
+Waldschmidt
+84'
+Moore5,0
+ Leverkusen
+Hofmann
+76'
+Tillman4,0
+Andrich
+88'
+Maza2,0
+Badé
+88'
+Medina3,0
+RESERVEBANK
+ Köln
+Zieler (Tor), Lochoshvili, Mensah, Thielmann
+ Leverkusen
+Blaswich (Tor), Oermann, Vazquez, Culbreath, Ben Seghir, Boniface
+KARTEN
+ Köln
+Krauß (3. Gelbe Karte)
+40'
+Moore (1. Gelbe Karte)
+46'
+Maina (2. Gelbe Karte)
+52'
+Schmied (1. Gelbe Karte)
+57'
+Sosa (2. Gelbe Karte)
+70'
+Simpson-Pusey (3. Gelbe Karte)
+90' +5
+ Leverkusen
+Medina (4. Gelbe Karte)
+33'
+Moreira (2. Gelbe Karte)
+52'
+Tapsoba (2. Gelbe Karte)
+53'
+Aleix Garcia (2. Gelbe Karte)
+90' +5
+Hofmann (1. Gelbe Karte)
+90' +5

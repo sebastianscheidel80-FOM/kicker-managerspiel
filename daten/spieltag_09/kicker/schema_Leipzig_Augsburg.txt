@@ -1,0 +1,142 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 9. Spieltag
+Leipzig
+4. Platz
+5
+:
+2
+3
+:
+1
+Augsburg
+14. Platz
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+0
+:
+1
+1'
+Kade
+Rechtsschuss, Ibrahimovic
+Banzuzi
+Linksschuss, Gruda
+34'
+1
+:
+1
+Nkunku
+Linksschuss, Gruda
+35'
+2
+:
+1
+Raum
+Linksschuss
+45'
++1
+3
+:
+1
+Romulo
+Linksschuss, Nkunku
+60'
+4
+:
+1
+Baumgartner
+Linksschuss, Nusa
+66'
+5
+:
+1
+5
+:
+2
+90'
++3
+Ogundu
+Linksschuss, Rieder
+AUFSTELLUNG
+ Leipzig
+Vandevoordt2,0
+R. Baku4,0
+Orban4,0
+Lukeba2,5
+Raum2,0
+El Aynaoui2,5
+Banzuzi2,0
+Gruda1,5
+Nkunku2,0
+Gomis4,0
+Romulo3,0
+ Augsburg
+Dahmen4,0
+Keitel5,0
+Gouweleeuw4,5
+Matsima4,5
+Fellhauer4,5
+Massengo4,5
+Rieder4,5
+Behrens5,5
+Kade3,5
+Ibrahimovic5,0
+Ribeiro5,0
+TRAINER
+ Leipzig
+Demichelis
+ Augsburg
+Baum
+WECHSEL
+ Leipzig
+Nusa2,0
+65'
+Gruda1,5
+Baumgartner2,0
+65'
+Romulo3,0
+Henrichs3,0
+65'
+R. Baku4,0
+Koné
+73'
+Orban4,0
+Esteve
+77'
+Lukeba2,5
+ Augsburg
+Claude-Maurice4,0
+46'
+Ibrahimovic5,0
+Schnitzer
+73'
+Massengo4,5
+Ogundu
+73'
+Ribeiro5,0
+Kömür
+87'
+Kade3,5
+RESERVEBANK
+ Leipzig
+Nyland (Tor), Maksimovic, Reitz, Seiwald
+ Augsburg
+Labrovic (Tor), Seol, M. Wolf, Husic, Gregoritsch
+KARTEN
+ Leipzig
+Raum (1. Gelbe Karte)
+26'
+ Augsburg
+Gouweleeuw (1. Gelbe Karte)
+45'
+Fellhauer (1. Gelbe Karte)
+72'

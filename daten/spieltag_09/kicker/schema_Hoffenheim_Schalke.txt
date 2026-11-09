@@ -1,0 +1,114 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 9. Spieltag
+Hoffenheim
+9. Platz
+2
+:
+1
+2
+:
+0
+Schalke
+17. Platz
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Asllani
+Rechtsschuss
+10'
+1
+:
+0
+Lemperle
+Linksschuss, Asllani
+26'
+2
+:
+0
+2
+:
+1
+81'
+Adamu
+Rechtsschuss, Dzeko
+AUFSTELLUNG
+ Hoffenheim
+Baumann4,0
+Coufal3,0
+Kabak3,0
+Machida2,0
+M. Rots3,5
+Avdullahu3,0
+Burger2,5
+Kramaric3,5
+Prass3,0
+Lemperle2,5
+Asllani2,0
+ Schalke
+Karius5,0
+Ayhan4,0
+Katic4,0
+Kurucay4,0
+Gosens3,5
+El-Faouzi3,0
+Tanaka3,0
+Ljubicic3,0
+Karaman4,0
+Aouchiche3,0
+H.-C. Hwang4,5
+TRAINER
+ Hoffenheim
+Ilzer
+ Schalke
+Muslic
+WECHSEL
+ Hoffenheim
+Hlozek
+70'
+Kramaric3,5
+Bernardo
+78'
+M. Rots3,5
+Daghim
+78'
+Asllani2,0
+Moerstedt
+90' +6
+Lemperle2,5
+ Schalke
+V. Becker3,0
+51'
+Gosens3,5
+Ke. Müller2,5
+51'
+Karius5,0
+Dina Ebimbe
+70'
+Ayhan4,0
+Adamu
+70'
+Tanaka3,0
+Dzeko
+76'
+Ljubicic3,0
+RESERVEBANK
+ Hoffenheim
+L. Philipp (Tor), Abraha, Lässig, Lenz, Fields
+ Schalke
+Gashi, Porath, Vozar, Lasme
+KARTEN
+ Hoffenheim
+ Schalke
+H.-C. Hwang (2. Gelbe Karte)
+75'
+Aouchiche (2. Gelbe Karte)
+90'
