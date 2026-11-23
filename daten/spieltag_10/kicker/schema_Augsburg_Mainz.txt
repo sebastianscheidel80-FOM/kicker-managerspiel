@@ -1,0 +1,121 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 10. Spieltag
+FC Augsburg
+10. Platz
+3
+:
+1
+2
+:
+0
+1. FSV Mainz 05
+13. Platz
+
+FCA
+
+M05
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Gregoritsch
+Rechtsschuss, Keitel
+19'
+1
+:
+0
+Bah
+Rechtsschuss, Schnitzer
+36'
+2
+:
+0
+Gregoritsch
+Rechtsschuss
+48'
+3
+:
+0
+3
+:
+1
+51'
+Königsdörffer
+Rechtsschuss, da Costa
+AUFSTELLUNG
+Dahmen3,0
+Bah2,0
+Keitel3,0
+Schnitzer2,5
+M. Wolf3,5
+Fellhauer3,5
+Rieder2,0
+Behrens3,0
+Kade3,0
+Claude-Maurice3,0
+Gregoritsch1,5
+Zentner4,0
+da Costa3,5
+Posch6,0
+Potulski3,5
+Caci4,0
+Kai. Sano4,0
+Mwene4,0
+Nebel5,0
+Amiri5,0
+Becker5,0
+P. Tietz5,0
+TRAINER
+Baum
+Fischer
+WECHSEL
+Ibrahimovic3,5
+64'
+Claude-Maurice3,0
+Ogundu
+73'
+Gregoritsch1,5
+Seol
+73'
+M. Wolf3,5
+Kömür
+90' +3
+Kade3,0
+Königsdörffer3,5
+46'
+Nebel5,0
+Widmer
+68'
+Caci4,0
+Hollerbach
+68'
+Becker5,0
+Martel
+81'
+da Costa3,5
+Nakuzola
+85'
+Mwene4,0
+RESERVEBANK
+Labrovic (Tor), Breithaupt, Husic, Suso, Ribeiro
+Schwolow (Tor), Gruber, J.-S. Lee, Maloney
+KARTEN
+Baum
+43'
+Fellhauer (2. Gelbe Karte)
+44'
+Amiri (2. Gelbe Karte)
+43'
+Posch (2. Gelbe Karte)
+75'
+Widmer (1. Gelbe Karte)
+76'

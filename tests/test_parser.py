@@ -276,6 +276,20 @@ def test_schema_breites_layout_ohne_teamueberschriften():
     assert nmecha.tore == 2
 
 
+def test_breites_layout_eingewechselter_wird_selbst_ausgewechselt():
+    """10. Spieltag, Bremen–HSV: Amoako kommt in der 19. Minute für Muheim und geht in der 72. selbst
+    wieder raus (Fabio Vieira kommt). Ohne Teamüberschriften muss der Verein des zweiten Wechsels über den
+    zuvor Eingewechselten gefunden werden – sonst fehlt Fabio Vieira und es gibt eine Warnung."""
+    text = (FIX / "schema_dortmund_paderborn_breit.txt").read_text(encoding="utf-8")
+    text = text.replace("WECHSEL\n", "WECHSEL\nAmoako6,0\n19'\nGuirassy2,5\nFabio Vieira\n72'\nAmoako\n", 1)
+    sp = schema_parsen(text)
+    assert sp.warnungen == []
+    ein = {s.name: (s.verein, s.minute, s.note) for s in sp.spieler if s.status == "Eingewechselt"}
+    assert ein["Amoako"] == ("Dortmund", "19'", "6,0")
+    assert ein["Fabio Vieira"] == ("Dortmund", "72'", None)
+    assert ein["F. Nmecha"] == ("Dortmund", "65'", "1,5") and ein["Lippmann"] == ("Paderborn", "67'", None)
+
+
 def test_tippfehler_in_letzter_zeile_gehoert_zum_block():
     """8. Spieltag, Daniel: „(Asslani)“ als letzte Zeile hinter „Romulo“ – ein reiner Tippfehler-Treffer
     direkt am Blockende darf nicht als Kommentar verworfen werden. „Ciao Mania“ nach der Leerzeile schon."""

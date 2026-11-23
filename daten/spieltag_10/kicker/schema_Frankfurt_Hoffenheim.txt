@@ -1,0 +1,110 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 10. Spieltag
+Eintracht Frankfurt
+7. Platz
+1
+:
+0
+1
+:
+0
+TSG Hoffenheim
+11. Platz
+
+SGE
+
+TSG
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Burkardt
+Rechtsschuss, Knauff
+25'
+1
+:
+0
+BESONDERE VORKOMMNISSE
+
+Atubolu hält Foulelfmeter von Kramaric (41.)
+Baumann hält Foulelfmeter von Burkardt (44.)
+
+AUFSTELLUNG
+Atubolu1,5
+Knauff3,0
+R. Koch3,5
+Brassier4,0
+Kosugi4,0
+Onyedika3,0
+Aseko3,5
+Doan3,0
+Chaibi3,0
+Ebnoutalib4,0
+Burkardt3,0
+Baumann2,0
+Coufal3,0
+Kabak4,5
+Machida4,0
+Bernardo4,5
+Avdullahu3,5
+Burger3,0
+Kramaric5,0
+Prass4,0
+Lemperle3,0
+Asllani4,0
+TRAINER
+Hütter
+Ilzer
+WECHSEL
+O. Höjlund3,5
+64'
+Aseko3,5
+Collins
+83'
+Knauff3,0
+M. Götze
+83'
+Ebnoutalib4,0
+Pimpong
+83'
+Burkardt3,0
+Hlozek3,0
+61'
+Kramaric5,0
+Daghim4,5
+61'
+Lemperle3,0
+Conté
+72'
+Asllani4,0
+M. Rots
+72'
+Bernardo4,5
+Moerstedt
+80'
+Prass4,0
+RESERVEBANK
+Kaua Santos (Tor), Chandler, Maluze, Amaimouni-Echghouyab, Ilicevic
+L. Philipp (Tor), Abraha, Lenz, Wimmer
+KARTEN
+Atubolu (1. Gelbe Karte)
+90' +3
+Hütter (2. Gelbe Karte)
+90' +4
+Pimpong (1. Gelbe Karte)
+90' +5
+Avdullahu (3. Gelbe Karte)
+69'
+Burger (4. Gelbe Karte)
+88'
+Kabak
+90' +3

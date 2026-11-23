@@ -1,0 +1,124 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 10. Spieltag
+Werder Bremen
+6. Platz
+4
+:
+0
+0
+:
+0
+Hamburger SV
+12. Platz
+
+SVW
+
+HSV
+
+INFO
+SCHEMA
+ANALYSE
+EINZELKRITIK
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+TORE
+Friedl
+Rechtsschuss
+55'
+1
+:
+0
+Njinmah
+Rechtsschuss, Füllkrug
+66'
+2
+:
+0
+Njinmah
+Rechtsschuss, Reis
+70'
+3
+:
+0
+Füllkrug
+Rechtsschuss, Erevbenagie
+90'
++2
+4
+:
+0
+AUFSTELLUNG
+Hein3,0
+Arthur3,0
+Pieper2,5
+Friedl2,0
+Deman2,5
+Reis2,5
+Regeer3,5
+Chuki2,5
+Dinkci3,5
+Njinmah1,5
+Füllkrug2,0
+Heuer Fernandes3,0
+Capaldo4,0
+Bornauw5,5
+Omari5,5
+El Ouahdi5,5
+Adeline4,0
+Muheim
+Möller Wolfe4,5
+Grönbaek5,0
+Rössing-Lelesiit4,0
+Daka5,5
+TRAINER
+Thioune
+Polzin
+WECHSEL
+Stalmach
+78'
+Chuki2,5
+Erevbenagie
+78'
+Dinkci3,5
+Itten
+88'
+Reis2,5
+Schmetgens
+88'
+Deman2,5
+Wojcik
+89'
+Njinmah1,5
+Amoako6,0
+19'
+Muheim
+Fabio Vieira
+72'
+Amoako
+Stange
+72'
+Rössing-Lelesiit4,0
+Moffi
+72'
+Daka5,5
+RESERVEBANK
+A. Schlager (Tor), Stark, Soylu, Quetant
+Tangvik (Tor), Bissi-Mouelle, Lemke, M. Vuskovic, Jatta
+KARTEN
+Pieper (1. Gelbe Karte)
+10'
+Chuki (2. Gelbe Karte)
+39'
+Deman (3. Gelbe Karte)
+50'
+Omari (4. Gelbe Karte)
+23'
+Capaldo (3. Gelbe Karte)
+74'
+Grönbaek (2. Gelbe Karte)
+84'

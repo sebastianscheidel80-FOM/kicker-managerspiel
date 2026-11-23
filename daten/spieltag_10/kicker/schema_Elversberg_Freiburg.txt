@@ -1,0 +1,99 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 10. Spieltag
+SV Elversberg
+9. Platz
+0
+:
+1
+0
+:
+0
+SC Freiburg
+3. Platz
+
+ELV
+
+SCF
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+0
+:
+1
+68'
+Matanovic
+Rechtsschuss, Beste
+AUFSTELLUNG
+Kristof3,0
+Gyamerah3,0
+Pinckert3,0
+Rohr3,5
+La. Günther3,5
+Keidel3,5
+Poreba4,0
+L. Petkov3,5
+Onyeka3,5
+Campbell4,0
+Mokwa3,0
+Backhaus2,5
+Treu2,5
+Ginter2,5
+Lienhart2,0
+Makengo3,0
+M. Eggestein3,0
+Engelhardt3,5
+Beste3,0
+Höler4,0
+Scherhant3,5
+Matanovic2,5
+TRAINER
+Wagner
+Schuster
+WECHSEL
+Futkeu4,0
+64'
+Onyeka3,5
+Sirch3,5
+64'
+Gyamerah3,0
+Krattenmacher
+74'
+Mokwa3,0
+Zimmerschied
+74'
+Campbell4,0
+Adam
+89'
+Rohr3,5
+Y. Suzuki
+71'
+Höler4,0
+Irié
+71'
+Beste3,0
+Grifo
+81'
+Scherhant3,5
+Goto
+81'
+Matanovic2,5
+RESERVEBANK
+Boss (Tor), Le Joncour, Condé, Schmahl
+F. Müller (Tor), Günter, Kübler, Rosenfelder, R. Yamamoto
+KARTEN
+Beste (2. Gelbe Karte)
+33'
+Matanovic (2. Gelbe Karte)
+70'
+Lienhart (2. Gelbe Karte)
+78'

@@ -187,6 +187,10 @@ def _team_bloecke(spiel: Spiel, zeilen: list[str], art: str = "") -> dict[str, l
             if v is None:
                 spiel.warnungen.append(f"Ausgewechselter {aus!r} keinem Team zuzuordnen")
                 continue
+            # Ein Eingewechselter kann später selbst ausgewechselt werden (z. B. nach Verletzung):
+            # sein Verein ist der des Spielers, den er ersetzt hat.
+            ein, _ = _name_note(zeilen[j])
+            team_von.setdefault(ein, v)
             bloecke.setdefault(v, []).extend(zeilen[j:j + 3])
         return bloecke
     return bloecke

@@ -1,0 +1,134 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 10. Spieltag
+1. FC Union Berlin
+17. Platz
+1
+:
+5
+1
+:
+1
+RB Leipzig
+4. Platz
+
+FCU
+
+RBL
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+0
+:
+1
+18'
+Nusa (Elfmeter)
+Rechtsschuss, Baumgartner
+Aebischer
+Linksschuss
+41'
+1
+:
+1
+1
+:
+2
+50'
+Romulo
+Rechtsschuss, Gruda
+1
+:
+3
+72'
+Gruda
+Linksschuss, Nkunku
+1
+:
+4
+76'
+Reitz
+Linksschuss, Raum
+1
+:
+5
+89'
+R. Baku
+Linksschuss, Gomis
+AUFSTELLUNG
+Rönnow3,0
+Haberer3,5
+van den Bosch5,0
+M. Friedrich5,5
+Köhn5,5
+R. Khedira4,0
+Aebischer3,0
+Schäfer3,5
+Burke5,5
+Ilic4,0
+Imeri4,5
+Vandevoordt2,0
+R. Baku2,5
+Orban2,5
+Lukeba3,0
+Raum3,5
+El Aynaoui3,0
+Baumgartner4,0
+Banzuzi4,0
+Gruda2,5
+Romulo3,0
+Nusa2,0
+TRAINER
+Lustrinelli
+Demichelis
+WECHSEL
+Jeong5,0
+61'
+Imeri4,5
+Gray5,0
+61'
+Ilic4,0
+Skarke
+73'
+Burke5,5
+Kemlein
+73'
+Schäfer3,5
+Güther
+78'
+Aebischer3,0
+Seiwald3,5
+61'
+Banzuzi4,0
+Nkunku3,0
+61'
+Baumgartner4,0
+Reitz
+70'
+El Aynaoui3,0
+Gomis
+70'
+Romulo3,0
+Maksimovic
+75'
+Gruda2,5
+RESERVEBANK
+Raab (Tor), Querfeld, Rothe, Trimmel
+Nyland (Tor), Esteve, Finkgräfe, Henrichs
+KARTEN
+Schäfer (1. Gelbe Karte)
+9'
+van den Bosch (5. Gelbe Karte)
+17'
+Gruda (1. Gelbe Karte)
+5'
+Banzuzi (1. Gelbe Karte)
+13'

@@ -1,0 +1,90 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 10. Spieltag
+FC Schalke 04
+16. Platz
+0
+:
+0
+0
+:
+0
+VfB Stuttgart
+8. Platz
+
+S04
+
+VFB
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Fehlanzeige
+AUFSTELLUNG
+Karius3,0
+Dina Ebimbe4,5
+Katic3,5
+Kurucay2,0
+V. Becker2,0
+El-Faouzi3,0
+Ljubicic2,5
+H.-C. Hwang5,0
+Karaman4,5
+Aouchiche3,0
+Adamu5,0
+Seimen2,5
+Jeltsch3,0
+Hendriks3,0
+Chabot3,0
+Mittelstädt3,0
+Prömel4,0
+Spalt4,0
+Leweling4,5
+Undav5,0
+Führich3,0
+Demirovic5,0
+TRAINER
+Muslic
+Hoeneß
+WECHSEL
+Sylla
+66'
+H.-C. Hwang5,0
+Ayhan
+81'
+Adamu5,0
+Tanaka
+86'
+Aouchiche3,0
+Dzeko
+86'
+Karaman4,5
+Pejcinovic5,0
+60'
+Demirovic5,0
+El Khannouss4,5
+60'
+Leweling4,5
+Nartey
+71'
+Spalt4,0
+Tiago Tomas
+80'
+Undav5,0
+Vagnoman
+80'
+Jeltsch3,0
+RESERVEBANK
+Ke. Müller (Tor), Gantenbein, Gosens, Bachmann, Lasme
+Bredlow (Tor), Al-Dakhil, Assignon, Karazor
+KARTEN
+Mittelstädt (2. Gelbe Karte)
+65'

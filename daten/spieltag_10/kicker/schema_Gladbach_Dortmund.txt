@@ -1,0 +1,102 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 10. Spieltag
+Bor. Mönchengladbach
+18. Platz
+0
+:
+1
+0
+:
+0
+Borussia Dortmund
+1. Platz
+
+BMG
+
+BVB
+
+INFO
+SCHEMA
+ANALYSE
+EINZELKRITIK
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+TORE
+0
+:
+1
+80'
+F. Nmecha
+Rechtsschuss, Sabitzer
+AUFSTELLUNG
+Batz4,5
+Diks4,0
+Sander4,0
+Chiarodia3,0
+Scally3,5
+Uno5,0
+Neuhaus3,5
+Castrop4,0
+Hack4,5
+Mohya4,0
+Machino4,0
+Kobel2,5
+Gadou3,5
+N. Schlotterbeck3,0
+Bensebaini3,5
+Ryerson3,5
+Bellingham4,0
+F. Nmecha2,5
+Svensson3,5
+Karetsas3,5
+Beier4,0
+Fabio Silva5,0
+TRAINER
+Blessin
+Kovac
+WECHSEL
+Nguefack4,0
+46'
+Uno5,0
+Herold
+74'
+Hack4,5
+Lidberg
+74'
+Machino4,0
+Honorat
+74'
+Castrop4,0
+Kühn
+85'
+Scally3,5
+Anton3,0
+46'
+Gadou3,5
+J. Veerman3,0
+60'
+Bellingham4,0
+Sabitzer
+72'
+Karetsas3,5
+Albert
+73'
+Fabio Silva5,0
+Nwaneri
+90' +2
+Beier4,0
+RESERVEBANK
+Nicolas (Tor), Konoplia, Fleck, Stöger
+A. Meyer (Tor), Kaua Prates, Mane, dos Santos
+KARTEN
+Uno (3. Gelbe Karte)
+32'
+Diks (4. Gelbe Karte)
+71'
+Gadou (2. Gelbe Karte)
+16'

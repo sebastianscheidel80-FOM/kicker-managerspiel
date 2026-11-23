@@ -1,0 +1,118 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 10. Spieltag
+Bayer 04 Leverkusen
+5. Platz
+4
+:
+0
+1
+:
+0
+SC Paderborn 07
+15. Platz
+
+B04
+
+SCP
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Moreira
+Rechtsschuss, Tillman
+14'
+1
+:
+0
+Moreira
+Linksschuss, Tella
+48'
+2
+:
+0
+Schick
+Linksschuss, Tella
+51'
+3
+:
+0
+E. Fernandez
+Linksschuss, Moreira
+59'
+4
+:
+0
+AUFSTELLUNG
+Flekken3,0
+Quansah2,0
+Badé3,0
+Tapsoba2,5
+Miguel2,0
+E. Fernandez1,5
+Aleix Garcia2,0
+Tella2,0
+Tillman2,0
+Moreira1,0
+Schick2,5
+Noll1,5
+ter Horst4,5
+Scheller5,0
+Hansen5,0
+Curda4,5
+Baack5,0
+Castaneda4,0
+Obermair5,0
+Müller5,0
+Vidovic5,5
+Marino5,0
+TRAINER
+Martinez
+Kettemann
+WECHSEL
+Andrich3,0
+60'
+E. Fernandez1,5
+Diaby2,5
+60'
+Tella2,0
+Hofmann
+67'
+Tillman2,0
+Kofane
+67'
+Schick2,5
+Oermann
+78'
+Tapsoba2,5
+Götze5,5
+46'
+ter Horst4,5
+Zeitler4,5
+57'
+Vidovic5,5
+Ulrich4,5
+57'
+Müller5,0
+Sticker
+73'
+Baack5,0
+Pieringer
+78'
+Marino5,0
+RESERVEBANK
+Blaswich (Tor), Medina, Culbreath, Maza
+Schubert (Tor), Lippmann, Philippe, S. Tigges
+KARTEN
+E. Fernandez (3. Gelbe Karte)
+54'
+Miguel (2. Gelbe Karte)
+55'

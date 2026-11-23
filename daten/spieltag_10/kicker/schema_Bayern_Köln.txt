@@ -1,0 +1,108 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 10. Spieltag
+Bayern München
+2. Platz
+1
+:
+1
+1
+:
+1
+1. FC Köln
+14. Platz
+
+FCB
+
+KOE
+
+INFO
+SCHEMA
+ANALYSE
+EINZELKRITIK
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+TORE
+0
+:
+1
+12'
+Moore
+Rechtsschuss, S. El Mala
+Brown
+Linksschuss, Bischof
+37'
+1
+:
+1
+AUFSTELLUNG
+Urbig2,0
+Laimer4,0
+Upamecano3,5
+Tah3,5
+Stanisic3,5
+Kimmich5,0
+Pavlovic5,0
+Olise4,5
+Karl5,0
+Brown3,0
+Kane
+Schwäbe4,0
+Schmied2,5
+Simpson-Pusey3,0
+Lochoshvili2,5
+Sebulonsen2,5
+Okon-Engstler2,5
+Krauß3,0
+Sosa2,0
+Maina4,0
+Moore2,5
+S. El Mala4,0
+TRAINER
+Kompany
+Wagner
+WECHSEL
+Bischof4,5
+20'
+Kane
+Binder4,5
+46'
+Olise4,5
+Musiala
+70'
+Laimer4,0
+M.-J. Kim
+70'
+Upamecano3,5
+Codjo-Evora
+87'
+Pavlovic5,0
+Thielmann
+77'
+Maina4,0
+Johannesson
+77'
+Okon-Engstler2,5
+Castro-Montes
+85'
+Sebulonsen2,5
+Heskey
+85'
+S. El Mala4,0
+Bülter
+90' +1
+Moore2,5
+RESERVEBANK
+Ulreich (Tor), Boey, H. Ito, Sapoko Ndiaye
+Zieler (Tor), Ache, M. El Mala, Waldschmidt
+KARTEN
+Upamecano (3. Gelbe Karte)
+62'
+Okon-Engstler (3. Gelbe Karte)
+56'
+S. El Mala (1. Gelbe Karte)
+66'
