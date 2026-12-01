@@ -1,0 +1,214 @@
+KICKERSPIEL SAISON 2026-2027
+
+*****************************************************************
+
+GESAMTSTAND NACH DEM 11. SPIELTAG
+
+PUNKTE
+
+1. Andreas, 195,0 Punkte
+2. Sebastian, 192,0 Punkte
+3. Wolfgang, 170,5 Punkte
+4. Daniel, 170,5 Punkte
+5. Thomas, 166,0 Punkte
+6. Martin, 156,0 Punkte
+
+SPIELTAGSSIEGE
+
+1. Andreas, 3,0
+   Sebastian, 3,0
+3. Thomas, 2,0
+   Wolfgang, 2,0
+5. Daniel, 0,0
+   Martin, 0,0
+
+*****************************************************************
+
+ERGEBNIS 11. SPIELTAG
+
+1. Sebastian, 20,5 Punkte
+2. Daniel, 19,5 Punkte
+3. Wolfgang, 19,0 Punkte
+4. Andreas, 16,0 Punkte
+5. Martin, 15,0 Punkte
+   Thomas, 15,0 Punkte
+
+ELF DES TAGES
+
+1. Daniel, 5,5 Punkte (1)
+   Wolfgang, 5,5 Punkte (1)
+3. Andreas, 2,5 Punkte (0)
+   Martin, 2,5 Punkte (0)
+   Sebastian, 2,5 Punkte (0)
+   Thomas, 2,5 Punkte (0)
+
+GEGENTORE
+
+1. Sebastian, 6,0 Punkte (3)
+2. Andreas, 5,0 Punkte (6)
+3. Daniel, 4,0 Punkte (7)
+4. Wolfgang, 3,0 Punkte (8)
+5. Martin, 2,0 Punkte (9)
+6. Thomas, 1,0 Punkte (10)
+
+NOTE
+
+1. Sebastian, 6,0 Punkte (3,23)
+2. Thomas, 5,0 Punkte (3,32)
+3. Daniel, 3,5 Punkte (3,36)
+   Wolfgang, 3,5 Punkte (3,36)
+5. Andreas, 2,0 Punkte (3,45)
+6. Martin, 1,0 Punkte (3,68)
+
+VORLAGEN
+
+1. Martin, 6,0 Punkte (4)
+2. Sebastian, 5,0 Punkte (3)
+3. Andreas, 3,0 Punkte (2)
+   Daniel, 3,0 Punkte (2)
+   Thomas, 3,0 Punkte (2)
+6. Wolfgang, 1,0 Punkte (0)
+
+TORE
+
+1. Wolfgang, 6,0 Punkte (4)
+2. Andreas, 3,5 Punkte (3)
+   Daniel, 3,5 Punkte (3)
+   Martin, 3,5 Punkte (3)
+   Thomas, 3,5 Punkte (3)
+6. Sebastian, 1,0 Punkte (0)
+
+
+MANAGER: SEBASTIAN (Great Licors)
+Ø-Note 3,23 · Gegentore 3 · Tore 0 · Vorlagen 3 · Elf des Tages 0  →  20,5 Punkte (Platz 1)
+--------------------------------------------------------------
+Pos Spieler             Elf Note  GegT  Vorl  Tore  Herkunft
+--- ------------------- --- ----  ----  ----  ----  --------
+TOR Urbig                   2,5   0                 
+ABW Laimer                  4,0   0                 
+ABW Raum                    3,5   2                 
+ABW Tapsoba                 2,5   1                 
+MIT Pavlovic                4,5                     
+MIT Campbell ↑              4,0                     für El Khannouss (Bank 3)
+MIT Gruda                   4,0                     
+MIT Aleix Garcia            2,5         1           
+MIT Maza                    2,5                     
+STU Burkardt                2,5         1           
+STU Nusa                    3,0                     
+    gewichtet           0   3,23  3     3     0     TW-GegT ×2 · MIT-Vorl ×2 · STU-Tore ×2
+    Rangpunkte          2,5 6,0   6,0   5,0   1,0   Summe 20,5
+Protokoll:
+  MIT El Khannouss: Kurzeinsatz ohne Note → Campbell rückt nach (Bank 3).
+
+
+MANAGER: DANIEL (Käsefüße)
+Ø-Note 3,36 · Gegentore 7 · Tore 3 · Vorlagen 2 · Elf des Tages 1  →  19,5 Punkte (Platz 2)
+--------------------------------------------------------------
+Pos Spieler             Elf Note  GegT  Vorl  Tore  Herkunft
+--- ------------------- --- ----  ----  ----  ----  --------
+TOR Zentner                 3,0   1                 
+ABW Mittelstädt             3,0   2                 
+ABW Bensebaini              5,5*  2                 Strafnote, Kurzeinsatz
+ABW Miguel ↑                2,5   1                 für Vagnoman (Bank 2)
+MIT Karetsas                3,0         1           
+MIT Wimmer ↑                4,0                     für Baumgartner (Bank 3)
+MIT F. Nmecha               2,5               1     
+MIT S. El Mala          ja  1,5               2     
+MIT Stiller                 3,5                     
+STU Romulo                  4,0                     
+STU Guirassy                4,5                     
+    gewichtet           1   3,36  7     2     3     TW-GegT ×2 · MIT-Vorl ×2 · STU-Tore ×2
+    Rangpunkte          5,5 3,5   4,0   3,0   3,5   Summe 19,5
+Protokoll:
+  ABW: mehrere Stammspieler ohne Note – innerhalb derselben Kategorie bleibt der zuerst genannte am längsten drin.
+  ABW Vagnoman: ohne Einsatz → Miguel rückt nach (Bank 2).
+  ABW Bensebaini: Kurzeinsatz ohne Note, kein Ersatz-ABW mit Note → Strafnote 5,5.
+  MIT Baumgartner: Kurzeinsatz ohne Note → Wimmer rückt nach (Bank 3).
+
+
+MANAGER: WOLFGANG (Vickings)
+Ø-Note 3,36 · Gegentore 8 · Tore 4 · Vorlagen 0 · Elf des Tages 1  →  19,0 Punkte (Platz 3)
+--------------------------------------------------------------
+Pos Spieler             Elf Note  GegT  Vorl  Tore  Herkunft
+--- ------------------- --- ----  ----  ----  ----  --------
+TOR Vandevoordt             3,5   2                 
+ABW Brown                   5,5*  0                 Strafnote, Kurzeinsatz
+ABW Svensson                3,5   2                 
+ABW Schlotterbeck           3,5   2                 
+MIT Veerman                 3,0                     
+MIT El Aynaoui              4,5                     
+MIT Suzuki                  3,0                     
+MIT Beste                   3,0                     
+MIT Honorat             ja  1,5               2     
+STU Füllkrug                2,0               1     
+STU Luis Diaz               4,0                     
+    gewichtet           1   3,36  8     0     4     TW-GegT ×2 · MIT-Vorl ×2 · STU-Tore ×2
+    Rangpunkte          5,5 3,5   3,0   1,0   6,0   Summe 19,0
+Protokoll:
+  ABW Brown: Kurzeinsatz ohne Note, kein Ersatz-ABW mit Note → Strafnote 5,5.
+    Ersatz 2 Baku (ABW) hat keine Note – übersprungen.
+
+
+MANAGER: ANDREAS (Fischköppe)
+Ø-Note 3,45 · Gegentore 6 · Tore 3 · Vorlagen 2 · Elf des Tages 0  →  16,0 Punkte (Platz 4)
+--------------------------------------------------------------
+Pos Spieler             Elf Note  GegT  Vorl  Tore  Herkunft
+--- ------------------- --- ----  ----  ----  ----  --------
+TOR Seimen                  3,0   2                 
+ABW Ginter ↑                2,5   2                 für Upamecano (Bank 2)
+ABW Stanisic                4,0   0                 
+ABW Kim                     3,0   0                 
+MIT Kimmich                 6,0                     
+MIT Doan                    4,0                     
+MIT Kade                    3,0         1           
+MIT Bellingham              3,5                     
+MIT E. Fernandez            3,5               1     
+STU Matanovic               2,5               1     
+STU Gregoritsch             3,0                     
+    gewichtet           0   3,45  6     2     3     TW-GegT ×2 · MIT-Vorl ×2 · STU-Tore ×2
+    Rangpunkte          2,5 2,0   5,0   3,0   3,5   Summe 16,0
+Protokoll:
+  ABW Upamecano: ohne Einsatz → Ginter rückt nach (Bank 2).
+
+
+MANAGER: MARTIN (Hansa Fürze)
+Ø-Note 3,68 · Gegentore 9 · Tore 3 · Vorlagen 4 · Elf des Tages 0  →  15,0 Punkte (Platz 5)
+--------------------------------------------------------------
+Pos Spieler             Elf Note  GegT  Vorl  Tore  Herkunft
+--- ------------------- --- ----  ----  ----  ----  --------
+TOR Kobel                   2,5   2                 
+ABW Simpson-Pusey           2,5   0                 
+ABW Diks ↑                  3,0   3           1     für Jeltsch (Bank 2)
+ABW Lienhart                3,0   2                 
+MIT Karl                    4,5                     
+MIT Leweling                4,5                     
+MIT Onyeka                  5,0                     
+MIT Amiri                   3,0         2           
+MIT Grönbaek                4,5                     
+STU Lemperle ↑              5,0                     für Olise (Bank 4)
+STU Nkunku                  3,0               1     
+    gewichtet           0   3,68  9     4     3     TW-GegT ×2 · MIT-Vorl ×2 · STU-Tore ×2
+    Rangpunkte          2,5 1,0   2,0   6,0   3,5   Summe 15,0
+Protokoll:
+  ABW Jeltsch: ohne Einsatz → Diks rückt nach (Bank 2).
+  STU Olise: ohne Einsatz → Lemperle rückt nach (Bank 4).
+
+
+MANAGER: THOMAS (Hallodries)
+Ø-Note 3,32 · Gegentore 10 · Tore 3 · Vorlagen 2 · Elf des Tages 0  →  15,0 Punkte (Platz 5)
+--------------------------------------------------------------
+Pos Spieler             Elf Note  GegT  Vorl  Tore  Herkunft
+--- ------------------- --- ----  ----  ----  ----  --------
+TOR Atubolu                 3,0   2                 
+ABW Anton                   3,5   2                 
+ABW Orban                   3,0   2                 
+ABW Chabot                  3,0   2                 
+MIT Petkov                  4,5                     
+MIT Prömel                  2,5               1     
+MIT Kai. Sano               4,0                     
+MIT Banzuzi                 4,0                     
+MIT Moore                   2,5         1           
+STU Schick                  2,5               1     
+STU Hlozek                  4,0                     
+    gewichtet           0   3,32  10    2     3     TW-GegT ×2 · MIT-Vorl ×2 · STU-Tore ×2
+    Rangpunkte          2,5 5,0   1,0   3,0   3,5   Summe 15,0

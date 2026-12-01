@@ -1,0 +1,119 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 11. Spieltag
+VfB Stuttgart
+9. Platz
+2
+:
+2
+1
+:
+1
+Eintracht Frankfurt
+7. Platz
+
+VFB
+
+SGE
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Prömel
+Rechtsschuss, Demirovic
+42'
+1
+:
+0
+1
+:
+1
+45'
++2
+Knauff
+Rechtsschuss, R. Koch
+Jaquez
+Kopfball, Undav
+53'
+2
+:
+1
+2
+:
+2
+62'
+Ebnoutalib
+Rechtsschuss, Burkardt
+AUFSTELLUNG
+Seimen3,0
+Jaquez2,5
+Chabot3,0
+Hendriks3,5
+Leweling4,5
+Karazor3,5
+Nartey3,5
+Mittelstädt3,0
+Prömel2,5
+Undav3,0
+Demirovic3,5
+Atubolu3,0
+Knauff2,0
+R. Koch3,5
+Brassier4,0
+Baum3,5
+M. Götze3,5
+Onyedika3,5
+Doan4,0
+Chaibi3,5
+Ebnoutalib3,0
+Burkardt2,5
+TRAINER
+Hoeneß
+Hütter
+WECHSEL
+Stiller3,5
+57'
+Nartey3,5
+Führich
+67'
+Hendriks3,5
+El Khannouss
+67'
+Karazor3,5
+Pejcinovic
+85'
+Undav3,0
+Tiago Tomas
+85'
+Demirovic3,5
+Aseko
+73'
+M. Götze3,5
+Ilicevic
+78'
+Doan4,0
+Amaimouni-Echghouyab
+78'
+Ebnoutalib3,0
+RESERVEBANK
+Bredlow (Tor), Al-Dakhil, Jeltsch, Vagnoman
+Kaua Santos (Tor), Collins, Kosugi, Maluze, Arrhov, Pimpong
+KARTEN
+Jaquez (2. Gelbe Karte)
+45' +1
+Karazor (3. Gelbe Karte)
+49'
+Chabot (3. Gelbe Karte)
+87'
+Mittelstädt (3. Gelbe Karte)
+90' +1
+R. Koch (2. Gelbe Karte)
+64'

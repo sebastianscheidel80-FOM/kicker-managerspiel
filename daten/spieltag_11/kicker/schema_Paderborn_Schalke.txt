@@ -1,0 +1,150 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 11. Spieltag
+SC Paderborn 07
+11. Platz
+8
+:
+1
+3
+:
+0
+FC Schalke 04
+16. Platz
+
+SCP
+
+S04
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+ter Horst
+Rechtsschuss, Scheller
+21'
+1
+:
+0
+Marino
+Rechtsschuss, S. Tigges
+39'
+2
+:
+0
+Marino
+Linksschuss, Curda
+45'
++4
+3
+:
+0
+S. Tigges
+Linksschuss, Baack
+55'
+4
+:
+0
+Marino
+Rechtsschuss, Müller
+57'
+5
+:
+0
+5
+:
+1
+59'
+Aouchiche
+Rechtsschuss, Karaman
+Zeitler
+Rechtsschuss, Vidovic
+73'
+6
+:
+1
+Vidovic (Elfmeter)
+Rechtsschuss, S. Michel
+85'
+7
+:
+1
+Götze
+Rechtsschuss, Vidovic
+90'
++6
+8
+:
+1
+AUFSTELLUNG
+Noll2,5
+ter Horst2,0
+Scheller2,5
+Hansen3,0
+Curda2,0
+Castaneda2,0
+Baack2,0
+Obermair2,5
+Müller2,0
+Marino1,0
+S. Tigges1,5
+Karius4,5
+Dina Ebimbe
+Katic6,0
+Kurucay6,0
+V. Becker5,5
+El-Faouzi6,0
+Ljubicic5,5
+Adamu6,0
+Karaman5,5
+Aouchiche5,0
+Dzeko5,5
+TRAINER
+Kettemann
+Muslic
+WECHSEL
+Zeitler2,0
+59'
+Marino1,0
+Vidovic2,0
+59'
+Müller2,0
+Götze
+76'
+Baack2,0
+Sticker
+76'
+Obermair2,5
+S. Michel
+81'
+S. Tigges1,5
+Ayhan6,0
+20'
+Dina Ebimbe
+H.-C. Hwang
+69'
+Karaman5,5
+Sylla
+69'
+Adamu6,0
+Gosens
+75'
+V. Becker5,5
+Tanaka
+75'
+Dzeko5,5
+RESERVEBANK
+Schubert (Tor), Mohr, Philippe, Pieringer
+Ke. Müller (Tor), Gantenbein, Bachmann, Porath
+KARTEN
+Karius (2. Gelbe Karte)
+45' +4
+Ayhan (1. Gelbe Karte)
+85'

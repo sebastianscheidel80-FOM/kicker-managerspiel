@@ -1,0 +1,121 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 11. Spieltag
+TSG Hoffenheim
+15. Platz
+0
+:
+4
+0
+:
+4
+FC Augsburg
+8. Platz
+
+TSG
+
+FCA
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+0
+:
+1
+12'
+Keitel
+Kopfball, Rieder
+0
+:
+2
+23'
+Rieder
+Linksschuss
+0
+:
+3
+34'
+M. Wolf
+Rechtsschuss, Kade
+0
+:
+4
+45'
++7
+Bah
+Kopfball, Claude-Maurice
+AUFSTELLUNG
+Baumann4,0
+Coufal4,0
+Machida3,5
+M. Rots5,5
+Avdullahu4,5
+Kramaric4,5
+Prass3,0
+Conté4,0
+Daghim4,0
+Wimmer4,0
+Lemperle5,0
+Dahmen3,0
+Bah2,5
+Keitel2,0
+Brackelmann3,0
+M. Wolf2,0
+Fellhauer3,0
+Rieder1,5
+Behrens3,0
+Kade3,0
+Claude-Maurice3,0
+Gregoritsch3,0
+TRAINER
+Ilzer
+Fröhling
+WECHSEL
+Bernardo3,0
+46'
+Conté4,0
+Asllani4,0
+61'
+Wimmer4,0
+Hlozek4,0
+61'
+Lemperle5,0
+Moerstedt
+71'
+Kramaric4,5
+Lenz
+83'
+Avdullahu4,5
+Schnitzer3,0
+46'
+Bah2,5
+Ribeiro3,0
+57'
+Gregoritsch3,0
+Ibrahimovic3,0
+57'
+Claude-Maurice3,0
+Husic
+75'
+Behrens3,0
+Seol
+84'
+Brackelmann3,0
+RESERVEBANK
+L. Philipp (Tor), Abraha, Lässig, Gjasula
+Labrovic (Tor), Kömür, Suso, Ogundu
+KARTEN
+M. Rots
+20'
+Bah (1. Gelbe Karte)
+18'
+Behrens (3. Gelbe Karte)
+56'

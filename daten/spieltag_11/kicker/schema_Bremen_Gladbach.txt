@@ -1,0 +1,140 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 11. Spieltag
+Werder Bremen
+6. Platz
+3
+:
+3
+1
+:
+1
+Bor. Mönchengladbach
+18. Platz
+
+SVW
+
+BMG
+
+INFO
+SCHEMA
+ANALYSE
+EINZELKRITIK
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+TORE
+0
+:
+1
+27'
+Diks (Elfmeter)
+Rechtsschuss
+Dinkci
+Rechtsschuss
+38'
+1
+:
+1
+1
+:
+2
+46'
+Honorat
+Rechtsschuss, Uno
+1
+:
+3
+78'
+Honorat
+Rechtsschuss, Mohya
+Dinkci
+Rechtsschuss, Schmetgens
+85'
+2
+:
+3
+Füllkrug
+Rechtsschuss
+90'
++2
+3
+:
+3
+BESONDERE VORKOMMNISSE
+
+Schlager sah ohne Einsatz zum Schluss Gelb.
+
+AUFSTELLUNG
+Hein2,0
+Arthur4,0
+Pieper3,0
+Friedl4,0
+Deman4,0
+Reis3,5
+Regeer4,5
+Chuki4,5
+Dinkci2,5
+Erevbenagie5,0
+Füllkrug2,0
+Batz2,5
+Diks3,0
+Sander4,0
+Chiarodia4,0
+Scally3,5
+Uno3,0
+Neuhaus2,5
+Castrop3,5
+Honorat1,5
+Mohya2,5
+Machino4,0
+TRAINER
+Thioune
+Blessin
+WECHSEL
+Schmetgens4,5
+46'
+Erevbenagie5,0
+Weiser
+72'
+Deman4,0
+Itten
+79'
+Chuki4,5
+Lynen
+86'
+Regeer4,5
+Herold
+75'
+Castrop3,5
+Nguefack
+75'
+Neuhaus2,5
+Fleck
+84'
+Honorat1,5
+Itakura
+84'
+Uno3,0
+Kleindienst
+89'
+Machino4,0
+RESERVEBANK
+A. Schlager (Tor) , Stark, Wojcik, Soylu, Stalmach
+Nicolas (Tor), Kühn, Stöger, Lidberg
+KARTEN
+Füllkrug (2. Gelbe Karte)
+44'
+Schmetgens (1. Gelbe Karte)
+57'
+A. Schlager (1. Gelbe Karte)
+90' +5
+Castrop (2. Gelbe Karte)
+36'
+Sander (2. Gelbe Karte)
+44'
+Machino (4. Gelbe Karte)
+55'

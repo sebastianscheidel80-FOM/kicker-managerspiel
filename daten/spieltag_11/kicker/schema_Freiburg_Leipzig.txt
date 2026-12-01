@@ -1,0 +1,118 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 11. Spieltag
+SC Freiburg
+3. Platz
+2
+:
+2
+2
+:
+0
+RB Leipzig
+4. Platz
+
+SCF
+
+RBL
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Matanovic
+Kopfball, Scherhant
+11'
+1
+:
+0
+M. Eggestein (Elfmeter)
+Rechtsschuss
+43'
+2
+:
+0
+2
+:
+1
+53'
+Nkunku (Elfmeter)
+Rechtsschuss, Henrichs
+2
+:
+2
+90'
++3
+Baumgartner
+Rechtsschuss, Gomis
+AUFSTELLUNG
+Backhaus2,5
+Kübler3,0
+Ginter2,5
+Lienhart3,0
+Treu2,5
+M. Eggestein3,0
+Engelhardt3,0
+Beste3,0
+Y. Suzuki3,0
+Scherhant3,0
+Matanovic2,5
+Vandevoordt3,5
+Henrichs3,0
+Orban3,0
+Esteve3,5
+Raum3,5
+El Aynaoui4,5
+Banzuzi4,0
+Gruda4,0
+Nkunku3,0
+Nusa3,0
+Romulo4,0
+TRAINER
+Schuster
+Demichelis
+WECHSEL
+Höler
+70'
+Matanovic2,5
+Rosenfelder
+79'
+Kübler3,0
+Goto
+79'
+Y. Suzuki3,0
+Irié
+83'
+Beste3,0
+Seiwald3,0
+46'
+El Aynaoui4,5
+Baumgartner
+66'
+Banzuzi4,0
+Reitz
+76'
+Nkunku3,0
+Gomis
+76'
+Gruda4,0
+R. Baku
+85'
+Henrichs3,0
+RESERVEBANK
+F. Müller (Tor), Günter, A. Jung, Grifo, R. Yamamoto
+Nyland (Tor), Finkgräfe, Koné, Maksimovic
+KARTEN
+El Aynaoui (3. Gelbe Karte)
+23'
+Banzuzi (2. Gelbe Karte)
+38'
+Gruda (2. Gelbe Karte)
+61'

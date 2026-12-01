@@ -1,0 +1,115 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 11. Spieltag
+1. FSV Mainz 05
+12. Platz
+2
+:
+1
+0
+:
+1
+1. FC Union Berlin
+17. Platz
+
+M05
+
+FCU
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+0
+:
+1
+37'
+Haberer
+Rechtsschuss, Imeri
+P. Tietz
+Kopfball, Amiri
+85'
+1
+:
+1
+Caci
+Rechtsschuss, Amiri
+90'
++2
+2
+:
+1
+AUFSTELLUNG
+Zentner3,0
+Posch3,5
+Gruber2,5
+Potulski4,0
+Caci3,0
+Kai. Sano4,0
+Martel4,0
+Widmer4,5
+Becker5,5
+Amiri3,0
+Königsdörffer5,5
+Rönnow2,5
+Haberer3,0
+Querfeld4,0
+M. Friedrich4,0
+Köhn4,0
+Aebischer4,0
+Schäfer3,5
+Burke5,0
+Imeri3,0
+Jeong4,0
+Ilic4,0
+TRAINER
+Fischer
+Lustrinelli
+WECHSEL
+da Costa3,5
+45' +2
+Potulski4,0
+P. Tietz
+66'
+Martel4,0
+Hollerbach
+66'
+Becker5,5
+J.-S. Lee
+78'
+Königsdörffer5,5
+Nebel
+79'
+Widmer4,5
+Trimmel
+76'
+Burke5,0
+Kemlein
+76'
+Imeri3,0
+Skarke
+83'
+Jeong4,0
+Gray
+83'
+Ilic4,0
+Ljubicic
+90' +3
+Haberer3,0
+RESERVEBANK
+Schwolow (Tor), Nakuzola, Kawasaki, Maloney
+Raab (Tor), Rothe, Güther, Latte Lath
+KARTEN
+Caci (2. Gelbe Karte)
+39'
+Königsdörffer (3. Gelbe Karte)
+45'
+Rönnow (1. Gelbe Karte)
+65'

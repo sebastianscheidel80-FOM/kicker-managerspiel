@@ -1,0 +1,122 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 11. Spieltag
+1. FC Köln
+10. Platz
+5
+:
+0
+3
+:
+0
+SV Elversberg
+13. Platz
+
+KOE
+
+ELV
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Bülter
+Kopfball, Sosa
+8'
+1
+:
+0
+S. El Mala
+Rechtsschuss, Moore
+16'
+2
+:
+0
+Bülter
+Kopfball, Sosa
+39'
+3
+:
+0
+Bülter
+Linksschuss
+63'
+4
+:
+0
+S. El Mala
+Rechtsschuss, Schmied
+68'
+5
+:
+0
+AUFSTELLUNG
+Schwäbe2,0
+Schmied2,0
+Simpson-Pusey2,5
+Krauß3,0
+Sebulonsen3,0
+Okon-Engstler2,0
+Sosa1,5
+Maina3,0
+Moore2,5
+Bülter1,0
+S. El Mala1,5
+Kristof4,0
+Gyamerah6,0
+Pinckert5,0
+Rohr5,5
+La. Günther4,5
+Keidel4,5
+Poreba4,0
+L. Petkov4,5
+Onyeka5,0
+Krattenmacher4,5
+Mokwa4,5
+TRAINER
+Wagner
+Wagner
+WECHSEL
+Johannesson3,5
+65'
+Moore2,5
+Thielmann
+73'
+Sebulonsen3,0
+Ache
+73'
+Bülter1,0
+Lochoshvili
+78'
+Krauß3,0
+Heskey
+78'
+S. El Mala1,5
+Condé4,0
+60'
+Gyamerah6,0
+Campbell4,0
+60'
+Krattenmacher4,5
+Sirch
+69'
+Keidel4,5
+Schmahl
+69'
+Onyeka5,0
+Adam
+89'
+La. Günther4,5
+RESERVEBANK
+Zieler (Tor), Mensah, M. El Mala, Waldschmidt
+Boss (Tor), Le Joncour, Futkeu
+KARTEN
+Rohr (2. Gelbe Karte)
+68'

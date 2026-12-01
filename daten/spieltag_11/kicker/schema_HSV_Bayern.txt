@@ -1,0 +1,90 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 11. Spieltag
+Hamburger SV
+14. Platz
+0
+:
+0
+0
+:
+0
+Bayern München
+2. Platz
+
+HSV
+
+FCB
+
+INFO
+SCHEMA
+ANALYSE
+EINZELKRITIK
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+TORE
+Fehlanzeige
+AUFSTELLUNG
+Heuer Fernandes3,0
+Bornauw3,0
+M. Vuskovic2,5
+Omari3,0
+El Ouahdi3,5
+Rössing-Lelesiit2,5
+Adeline3,0
+Lemke4,0
+Möller Wolfe3,5
+Daka5,0
+Grönbaek4,5
+Urbig2,5
+Boey3,5
+M.-J. Kim3,0
+Tah3,0
+Stanisic4,0
+Kimmich6,0
+Bischof4,0
+Karl4,5
+Pavlovic4,5
+Sapoko Ndiaye5,0
+Codjo-Evora4,5
+TRAINER
+Polzin
+Kompany
+WECHSEL
+Stange3,5
+65'
+Rössing-Lelesiit2,5
+Fabio Vieira3,5
+65'
+Lemke4,0
+Jatta4,0
+65'
+El Ouahdi3,5
+Moffi
+76'
+Daka5,0
+Luis Diaz4,0
+46'
+Sapoko Ndiaye5,0
+Laimer4,0
+52'
+Karl4,5
+Brown
+87'
+Laimer
+RESERVEBANK
+Tangvik (Tor), Bissi-Mouelle, Nandja, Pherai, von Diczelski
+Ulreich (Tor), H. Ito, Upamecano, Cardozo, Assomo, Binder
+KARTEN
+Möller Wolfe (1. Gelbe Karte)
+45'
+El Ouahdi (2. Gelbe Karte)
+55'
+Jatta (1. Gelbe Karte)
+77'
+Kimmich
+44'

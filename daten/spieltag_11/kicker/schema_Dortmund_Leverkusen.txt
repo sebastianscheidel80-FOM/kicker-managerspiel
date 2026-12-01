@@ -1,0 +1,111 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 11. Spieltag
+Borussia Dortmund
+1. Platz
+1
+:
+2
+1
+:
+0
+Bayer 04 Leverkusen
+5. Platz
+
+BVB
+
+B04
+
+INFO
+SCHEMA
+ANALYSE
+EINZELKRITIK
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+TORE
+F. Nmecha
+Rechtsschuss, Karetsas
+8'
+1
+:
+0
+1
+:
+1
+69'
+Schick
+Kopfball, Aleix Garcia
+1
+:
+2
+80'
+E. Fernandez
+Kopfball, Diaby
+AUFSTELLUNG
+Kobel2,5
+Gadou3,0
+Anton3,5
+N. Schlotterbeck3,5
+Svensson3,5
+J. Veerman3,0
+Beier3,5
+Bellingham3,5
+F. Nmecha2,5
+Karetsas3,0
+Guirassy4,5
+Flekken3,0
+Quansah3,0
+Tapsoba2,5
+Medina3,5
+Miguel2,5
+Aleix Garcia2,5
+E. Fernandez3,5
+Tella4,5
+Maza2,5
+Moreira3,0
+Schick2,5
+TRAINER
+Kovac
+Martinez
+WECHSEL
+Fabio Silva4,0
+39'
+Karetsas3,0
+Ryerson4,0
+62'
+Guirassy4,5
+Bensebaini
+70'
+Anton3,5
+Nwaneri
+70'
+Bellingham3,5
+Chukwuemeka
+70'
+Beier3,5
+Diaby2,5
+61'
+Tella4,5
+Tillman
+76'
+Moreira3,0
+Kofane
+88'
+Schick2,5
+G. Doué
+88'
+Maza2,5
+RESERVEBANK
+Drewes (Tor), Mane, Sabitzer, Albert
+Blaswich (Tor), Badé, Oermann, Culbreath, Hofmann
+KARTEN
+Anton (3. Gelbe Karte)
+12'
+F. Nmecha (3. Gelbe Karte)
+45' +4
+Aleix Garcia (3. Gelbe Karte)
+9'
