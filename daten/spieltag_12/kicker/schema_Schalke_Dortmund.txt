@@ -1,0 +1,104 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 12. Spieltag
+FC Schalke 04
+16. Platz
+0
+:
+1
+0
+:
+1
+Borussia Dortmund
+1. Platz
+
+S04
+
+BVB
+
+INFO
+SCHEMA
+ANALYSE
+EINZELKRITIK
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+TORE
+0
+:
+1
+19'
+Guirassy
+Rechtsschuss, Beier
+AUFSTELLUNG
+Karius3,0
+Ayhan3,5
+Katic4,0
+Kurucay3,5
+V. Becker3,0
+El-Faouzi4,5
+Ljubicic4,5
+Gosens3,5
+Karaman4,5
+Aouchiche5,0
+Sylla4,5
+Kobel2,0
+Gadou3,0
+Mane3,5
+N. Schlotterbeck2,0
+Beier3,0
+J. Veerman2,0
+Bensebaini4,0
+Bellingham3,5
+F. Nmecha3,5
+Guirassy3,0
+Fabio Silva3,5
+TRAINER
+Muslic
+Kovac
+WECHSEL
+H.-C. Hwang3,5
+46'
+Aouchiche5,0
+Gantenbein
+75'
+Gosens3,5
+Dzeko
+75'
+Sylla4,5
+Bachmann
+81'
+Ljubicic4,5
+Adamu
+86'
+Katic4,0
+Chukwuemeka
+69'
+Fabio Silva3,5
+Sabitzer
+69'
+Bellingham3,5
+Riedl
+86'
+Guirassy3,0
+Kaua Prates
+90' +1
+Mane3,5
+Nwaneri
+90' +2
+Beier3,0
+RESERVEBANK
+Ke. Müller (Tor), T. Becker, Khadr, Porath
+A. Meyer (Tor), dos Santos, Yamamoto, Albert
+KARTEN
+Ayhan (2. Gelbe Karte)
+15'
+V. Becker (2. Gelbe Karte)
+86'
+Kurucay (3. Gelbe Karte)
+90' +3
+F. Nmecha (4. Gelbe Karte)
+90' +3

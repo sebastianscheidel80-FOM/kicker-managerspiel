@@ -1,0 +1,118 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 12. Spieltag
+RB Leipzig
+5. Platz
+1
+:
+3
+1
+:
+1
+1. FSV Mainz 05
+9. Platz
+
+RBL
+
+M05
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+0
+:
+1
+3'
+P. Tietz
+Rechtsschuss, Posch
+Reitz
+Rechtsschuss, Maksimovic
+10'
+1
+:
+1
+1
+:
+2
+82'
+J.-S. Lee
+Linksschuss
+1
+:
+3
+85'
+Finkgräfe (Eigentor)
+Rechtsschuss, Becker
+AUFSTELLUNG
+Nyland2,5
+Henrichs4,0
+Orban4,0
+Esteve4,0
+Finkgräfe5,0
+Seiwald4,5
+Reitz3,0
+Nkunku4,0
+Maksimovic4,5
+Romulo4,0
+Gomis4,0
+Zentner3,0
+da Costa3,0
+Gruber3,0
+Posch2,5
+Widmer3,0
+Martel2,0
+Kai. Sano4,0
+Caci2,5
+Königsdörffer3,0
+Amiri3,0
+P. Tietz2,0
+TRAINER
+Demichelis
+Fischer
+WECHSEL
+El Aynaoui4,0
+46'
+Seiwald4,5
+Lukeba3,5
+55'
+Esteve4,0
+Gruda3,5
+56'
+Maksimovic4,5
+Nusa3,5
+56'
+Gomis4,0
+Baumgartner
+74'
+Nkunku4,0
+Becker
+72'
+Königsdörffer3,0
+J.-S. Lee
+79'
+Amiri3,0
+Mwene
+90' +2
+Widmer3,0
+Hollerbach
+90' +2
+P. Tietz2,0
+Maloney
+90' +2
+Kai. Sano4,0
+RESERVEBANK
+Vandevoordt (Tor), R. Baku, Raum, Banzuzi
+Kinzig (Tor), Bell, Nakuzola, Nebel
+KARTEN
+da Costa (2. Gelbe Karte)
+23'
+Martel (1. Gelbe Karte)
+87'

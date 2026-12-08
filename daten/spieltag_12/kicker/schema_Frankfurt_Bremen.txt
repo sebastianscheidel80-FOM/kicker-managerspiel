@@ -1,0 +1,116 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 12. Spieltag
+Eintracht Frankfurt
+7. Platz
+2
+:
+1
+1
+:
+1
+Werder Bremen
+6. Platz
+
+SGE
+
+SVW
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+0
+:
+1
+20'
+Schmetgens
+Linksschuss, Chuki
+Friedl (Eigentor)
+Linksschuss, Knauff
+29'
+1
+:
+1
+Chaibi
+Rechtsschuss, Ebnoutalib
+64'
+2
+:
+1
+AUFSTELLUNG
+Atubolu2,5
+Knauff1,5
+R. Koch3,0
+Brassier2,5
+Baum3,0
+Onyedika3,5
+M. Götze3,5
+Chaibi3,0
+Uzun3,5
+Ebnoutalib4,0
+Burkardt4,0
+Hein2,5
+Schmetgens3,0
+Pieper3,0
+Friedl4,0
+Deman4,0
+Reis3,5
+Regeer4,0
+Dinkci4,5
+Chuki4,0
+Weiser4,5
+Füllkrug4,5
+TRAINER
+Hütter
+Thioune
+WECHSEL
+Maluze4,0
+33'
+R. Koch3,0
+Aseko
+74'
+M. Götze3,5
+Amaimouni-Echghouyab
+74'
+Ebnoutalib4,0
+Pimpong
+90' +1
+Burkardt4,0
+Ilicevic
+90' +1
+Chaibi3,0
+Grüll4,5
+46'
+Weiser4,5
+Lynen4,0
+61'
+Chuki4,0
+Itten
+78'
+Deman4,0
+Erevbenagie
+88'
+Dinkci4,5
+Stalmach
+89'
+Regeer4,0
+RESERVEBANK
+Kaua Santos (Tor), Chandler, Collins, Kosugi
+A. Schlager (Tor), Wojcik, Alvero
+KARTEN
+Uzun (1. Gelbe Karte)
+14'
+Deman (4. Gelbe Karte)
+11'
+Pieper (2. Gelbe Karte)
+71'
+Schmetgens (2. Gelbe Karte)
+81'

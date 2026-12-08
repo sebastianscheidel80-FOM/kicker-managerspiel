@@ -1,0 +1,144 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 12. Spieltag
+SV Elversberg
+10. Platz
+5
+:
+2
+3
+:
+0
+VfB Stuttgart
+12. Platz
+
+ELV
+
+VFB
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Onyeka
+Linksschuss, Futkeu
+13'
+1
+:
+0
+Futkeu
+Rechtsschuss, L. Petkov
+19'
+2
+:
+0
+Futkeu
+Rechtsschuss, Kristof
+41'
+3
+:
+0
+Krattenmacher
+Rechtsschuss
+72'
+4
+:
+0
+4
+:
+1
+74'
+Undav
+Rechtsschuss, Pejcinovic
+4
+:
+2
+76'
+Pejcinovic
+Kopfball, El Khannouss
+La. Günther
+Linksschuss, Krattenmacher
+79'
+5
+:
+2
+AUFSTELLUNG
+Kristof2,5
+Sirch3,0
+Pinckert3,0
+Rohr2,5
+La. Günther3,0
+Keidel3,5
+Poreba2,5
+L. Petkov2,0
+Onyeka2,5
+Zimmerschied3,0
+Futkeu1,5
+Seimen5,0
+Jaquez5,0
+Al-Dakhil6,0
+Hendriks5,0
+Karazor5,5
+Leweling5,0
+Prömel5,0
+Stiller4,5
+Führich4,5
+El Khannouss4,0
+Demirovic5,0
+TRAINER
+Wagner
+Hoeneß
+WECHSEL
+Krattenmacher
+67'
+Zimmerschied3,0
+Darvich
+75'
+Onyeka2,5
+Mokwa
+75'
+Futkeu1,5
+Adam
+87'
+L. Petkov2,0
+Condé
+87'
+Keidel3,5
+Undav4,0
+56'
+Demirovic5,0
+Nartey4,5
+56'
+Prömel5,0
+Tiago Tomas
+68'
+Leweling5,0
+Pejcinovic
+68'
+Karazor5,5
+Sauer
+84'
+Führich4,5
+RESERVEBANK
+Boss (Tor), Le Joncour, Mickelson, Schnellbacher
+Bredlow (Tor), Assignon, Vagnoman, Zagadou
+KARTEN
+Frantz (1. Gelbe Karte)
+65'
+Poreba (1. Gelbe Karte)
+66'
+Onyeka (2. Gelbe Karte)
+75'
+La. Günther (3. Gelbe Karte)
+80'
+Hendriks (1. Gelbe Karte)
+71'
+Nartey (1. Gelbe Karte)
+82'

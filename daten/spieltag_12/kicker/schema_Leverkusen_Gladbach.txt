@@ -1,0 +1,113 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 12. Spieltag
+Bayer 04 Leverkusen
+3. Platz
+3
+:
+1
+0
+:
+1
+Bor. Mönchengladbach
+18. Platz
+
+B04
+
+BMG
+
+INFO
+SCHEMA
+ANALYSE
+EINZELKRITIK
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+TORE
+0
+:
+1
+4'
+Mohya
+Rechtsschuss, Machino
+Schick (Elfmeter)
+Linksschuss
+80'
+1
+:
+1
+Schick
+Kopfball, Hofmann
+89'
+2
+:
+1
+Schick (Elfmeter)
+Linksschuss, Hofmann
+90'
++6
+3
+:
+1
+AUFSTELLUNG
+Flekken3,0
+Quansah4,0
+Badé4,5
+Tapsoba3,0
+Miguel3,5
+Tillman4,0
+Aleix Garcia3,0
+Diaby2,5
+Maza3,0
+Moreira4,5
+Kofane3,5
+Batz2,0
+Diks4,0
+Sander4,5
+Chiarodia4,5
+Scally3,0
+Uno3,5
+Neuhaus3,5
+Castrop3,5
+Honorat4,0
+Mohya3,0
+Machino3,0
+TRAINER
+Martinez
+Blessin
+WECHSEL
+Schick1,0
+56'
+Kofane3,5
+Tella3,5
+57'
+Moreira4,5
+E. Fernandez3,0
+57'
+Tillman4,0
+G. Doué
+81'
+Badé4,5
+Hofmann1,0
+81'
+Miguel3,5
+Kleindienst
+80'
+Machino3,0
+Bolin
+86'
+Honorat4,0
+Lidberg
+90' +2
+Scally3,0
+RESERVEBANK
+Blaswich (Tor), Oermann, Vazquez, Ben Seghir
+Nicolas (Tor), Herold, Itakura, Kühn, Nguefack, Stöger
+KARTEN
+Tillman (1. Gelbe Karte)
+55'
+Sander (3. Gelbe Karte)
+90' +5

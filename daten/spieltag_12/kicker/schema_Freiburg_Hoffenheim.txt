@@ -1,0 +1,107 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 12. Spieltag
+SC Freiburg
+4. Platz
+1
+:
+1
+1
+:
+1
+TSG Hoffenheim
+15. Platz
+
+SCF
+
+TSG
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Grifo
+Rechtsschuss, Irié
+26'
+1
+:
+0
+1
+:
+1
+37'
+Daghim
+Linksschuss, Asllani
+AUFSTELLUNG
+Backhaus3,0
+Treu3,5
+Ginter3,0
+Lienhart3,5
+Makengo3,5
+M. Eggestein3,5
+Engelhardt3,0
+Irié3,0
+Y. Suzuki4,0
+Grifo3,0
+Matanovic2,5
+Baumann3,0
+Coufal3,5
+Machida3,0
+Bernardo4,0
+Daghim2,5
+Avdullahu3,5
+Prass3,0
+Wimmer4,0
+Kramaric4,0
+Asllani3,0
+Hlozek2,5
+TRAINER
+Schuster
+Ilzer
+WECHSEL
+R. Yamamoto
+72'
+Engelhardt3,0
+Kübler
+72'
+Treu3,5
+Goto
+83'
+Matanovic2,5
+Höler
+87'
+Grifo3,0
+Yilmaz
+87'
+Irié3,0
+Abraha
+67'
+Wimmer4,0
+Conté
+67'
+Kramaric4,0
+Lemperle
+78'
+Hlozek2,5
+Lenz
+90' +5
+Bernardo4,0
+RESERVEBANK
+F. Müller (Tor), Günter, Rosenfelder, Osterhage
+L. Philipp (Tor), Lässig, Gjasula, Hencke, Moerstedt
+KARTEN
+Lienhart (3. Gelbe Karte)
+63'
+R. Yamamoto (1. Gelbe Karte)
+73'
+Matanovic (3. Gelbe Karte)
+77'
+Coufal (1. Gelbe Karte)
+52'

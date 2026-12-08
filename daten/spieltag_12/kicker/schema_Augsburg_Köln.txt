@@ -1,0 +1,113 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 12. Spieltag
+FC Augsburg
+8. Platz
+2
+:
+0
+0
+:
+0
+1. FC Köln
+13. Platz
+
+FCA
+
+KOE
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Sosa (Eigentor)
+Rücken
+75'
+1
+:
+0
+Kömür
+Linksschuss, Bah
+90'
++1
+2
+:
+0
+AUFSTELLUNG
+Dahmen2,5
+Bah2,0
+Keitel3,0
+Brackelmann3,0
+M. Wolf3,0
+Fellhauer3,5
+Rieder3,5
+Behrens3,5
+Kade4,0
+Claude-Maurice3,0
+Ribeiro4,5
+Schwäbe3,5
+Sebulonsen3,5
+Simpson-Pusey3,0
+Lochoshvili4,5
+Thielmann3,5
+Sosa3,0
+Johannesson4,5
+Okon-Engstler3,5
+Bülter4,5
+Moore5,0
+S. El Mala4,0
+TRAINER
+Baum
+Wagner
+WECHSEL
+Ogundu
+71'
+Kade4,0
+Seol
+71'
+Behrens3,5
+Gregoritsch
+71'
+Ribeiro4,5
+Schnitzer
+78'
+Brackelmann3,0
+Kömür
+88'
+Claude-Maurice3,0
+Ache
+67'
+Bülter4,5
+Maina
+67'
+Moore5,0
+Krauß
+76'
+Thielmann3,5
+M. El Mala
+84'
+Okon-Engstler3,5
+Waldschmidt
+84'
+Sebulonsen3,5
+RESERVEBANK
+Labrovic (Tor), Husic, Ibrahimovic, Massengo
+Zieler (Tor), Mensah, Stapelmann, Heskey
+KARTEN
+Brackelmann (1. Gelbe Karte)
+78'
+Rieder (2. Gelbe Karte)
+90' +3
+Wagner (1. Gelbe Karte)
+39'
+M. El Mala (1. Gelbe Karte)
+87'
+S. El Mala (2. Gelbe Karte)
+90' +4

@@ -1,0 +1,96 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 12. Spieltag
+Bayern München
+2. Platz
+1
+:
+0
+1
+:
+0
+SC Paderborn 07
+13. Platz
+
+FCB
+
+SCP
+
+INFO
+SCHEMA
+ANALYSE
+EINZELKRITIK
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+TORE
+Olise
+Linksschuss, Karl
+11'
+1
+:
+0
+AUFSTELLUNG
+Ulreich1,0
+Boey4,5
+M.-J. Kim2,5
+Tah1,5
+Stanisic3,0
+Bischof3,0
+Pavlovic3,0
+Olise3,0
+Karl3,5
+Brown3,5
+Codjo-Evora3,5
+Noll2,5
+Götze2,5
+Scheller2,5
+Hansen3,0
+Curda3,0
+Castaneda2,5
+Baack4,0
+Lippmann3,5
+Müller4,5
+Zeitler4,5
+Marino4,0
+TRAINER
+Kompany
+Kettemann
+WECHSEL
+Luis Diaz4,0
+59'
+Karl3,5
+H. Ito
+85'
+Brown3,5
+Sapoko Ndiaye
+90' +2
+Olise3,0
+Ulrich4,0
+60'
+Müller4,5
+S. Tigges3,5
+60'
+Marino4,0
+Batista Meier
+69'
+Zeitler4,5
+Mohr
+78'
+Baack4,0
+Philippe
+79'
+Lippmann3,5
+RESERVEBANK
+Bärtl (Tor), Podar-Stiube (Tor), Cardozo, Santos, Assomo, Binder
+Schubert (Tor), M. Hoffmeier, Sticker, Pieringer
+KARTEN
+Olise (1. Gelbe Karte)
+85'
+Stanisic (2. Gelbe Karte)
+90' +3
+Hansen (2. Gelbe Karte)
+76'

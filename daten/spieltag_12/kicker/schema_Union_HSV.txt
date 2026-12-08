@@ -1,0 +1,113 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 12. Spieltag
+1. FC Union Berlin
+17. Platz
+1
+:
+2
+1
+:
+1
+Hamburger SV
+11. Platz
+
+FCU
+
+HSV
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+0
+:
+1
+17'
+Fabio Vieira (Elfmeter)
+Linksschuss, El Ouahdi
+Ilic
+Rechtsschuss, Latte Lath
+20'
+1
+:
+1
+1
+:
+2
+90'
++2
+Capaldo
+Rechtsschuss, Grönbaek
+BESONDERE VORKOMMNISSE
+
+Rönnow hält Foulelfmeter von Fabio Vieira (40.)
+
+AUFSTELLUNG
+Rönnow2,0
+van den Bosch3,0
+Querfeld5,0
+Rothe3,5
+Haberer3,5
+Aebischer3,5
+Köhn3,5
+Jeong4,5
+Schäfer4,0
+Ilic2,5
+Latte Lath4,0
+Heuer Fernandes2,0
+Bornauw3,0
+M. Vuskovic4,0
+Omari3,0
+El Ouahdi4,0
+Adeline3,5
+Möller Wolfe4,0
+Rössing-Lelesiit2,0
+Grönbaek4,0
+Fabio Vieira3,0
+Daka5,0
+TRAINER
+Thorup
+Polzin
+WECHSEL
+Burke
+67'
+Latte Lath4,0
+Imeri
+79'
+Schäfer4,0
+Burcu
+79'
+Jeong4,5
+Trimmel
+88'
+Haberer3,5
+Ljubicic
+88'
+Ilic2,5
+Moffi
+74'
+Daka5,0
+Capaldo
+79'
+Rössing-Lelesiit2,0
+Torunarigha
+90' +4
+Fabio Vieira3,0
+RESERVEBANK
+Raab (Tor), M. Friedrich, Kemlein, Skarke
+Tangvik (Tor), Bissi-Mouelle, Lemke, Nandja, Jatta, Stange
+KARTEN
+Haberer (4. Gelbe Karte)
+74'
+Aebischer (2. Gelbe Karte)
+89'
+Rössing-Lelesiit (1. Gelbe Karte)
+74'
