@@ -258,20 +258,6 @@
         },
         {
           "position": "MIT",
-          "spieler_id": "Freiburg:Grifo",
-          "name": "Grifo",
-          "herkunft": "Nachrücker",
-          "note": "3",
-          "strafnote": false,
-          "tore": 1,
-          "tore_gew": 1,
-          "vorlagen": 0,
-          "vorlagen_gew": 0,
-          "gegentore_gew": 0,
-          "edt": false
-        },
-        {
-          "position": "MIT",
           "spieler_id": "Hoffenheim:Wimmer",
           "name": "Wimmer",
           "herkunft": "Nachrücker",
@@ -327,6 +313,20 @@
           "edt": false
         },
         {
+          "position": "MIT",
+          "spieler_id": "Freiburg:Grifo",
+          "name": "Grifo",
+          "herkunft": "Stamm",
+          "note": "3",
+          "strafnote": false,
+          "tore": 1,
+          "tore_gew": 1,
+          "vorlagen": 0,
+          "vorlagen_gew": 0,
+          "gegentore_gew": 0,
+          "edt": false
+        },
+        {
           "position": "STU",
           "spieler_id": "Leipzig:Romulo",
           "name": "Romulo",
@@ -358,9 +358,8 @@
       "protokoll": [
         "ABW Ito: Kurzeinsatz ohne Note, kein Ersatz-ABW mit Note → Strafnote 5,5.",
         "  Ersatz 2 Mittelstädt (ABW) nicht eingesetzt – übersprungen.",
-        "MIT: mehrere Stammspieler ohne Note – innerhalb derselben Kategorie bleibt der zuerst genannte am längsten drin.",
-        "MIT Karetsas: ohne Einsatz → Grifo rückt nach (Bank 3).",
-        "MIT Baumgartner: Kurzeinsatz ohne Note → Wimmer rückt nach (Bank 4)."
+        "MIT Baumgartner: Kurzeinsatz ohne Note → Wimmer rückt nach (Bank 3).",
+        "  Ersatz 4 Nebel (MIT) nicht eingesetzt – übersprungen."
       ],
       "warnungen": []
     },

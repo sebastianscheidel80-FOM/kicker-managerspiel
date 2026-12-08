@@ -179,11 +179,11 @@ TOR Flekken                 3,0   1
 ABW Ito                     5,5*  0                 Strafnote, Kurzeinsatz
 ABW Lukeba                  3,5   3                 
 ABW Miguel                  3,5   1                 
-MIT Grifo ↑                 3,0               1     für Karetsas (Bank 3)
-MIT Wimmer ↑                4,0                     für Baumgartner (Bank 4)
+MIT Wimmer ↑                4,0                     für Baumgartner (Bank 3)
 MIT F. Nmecha               3,5                     
 MIT S. El Mala              4,0                     
 MIT Stiller                 4,5                     
+MIT Grifo                   3,0               1     
 STU Romulo                  4,0                     
 STU Guirassy                3,0               1     
     gewichtet           0   3,77  6     0     3     TW-GegT ×2 · MIT-Vorl ×2 · STU-Tore ×2
@@ -191,9 +191,8 @@ STU Guirassy                3,0               1
 Protokoll:
   ABW Ito: Kurzeinsatz ohne Note, kein Ersatz-ABW mit Note → Strafnote 5,5.
     Ersatz 2 Mittelstädt (ABW) nicht eingesetzt – übersprungen.
-  MIT: mehrere Stammspieler ohne Note – innerhalb derselben Kategorie bleibt der zuerst genannte am längsten drin.
-  MIT Karetsas: ohne Einsatz → Grifo rückt nach (Bank 3).
-  MIT Baumgartner: Kurzeinsatz ohne Note → Wimmer rückt nach (Bank 4).
+  MIT Baumgartner: Kurzeinsatz ohne Note → Wimmer rückt nach (Bank 3).
+    Ersatz 4 Nebel (MIT) nicht eingesetzt – übersprungen.
 
 
 MANAGER: SEBASTIAN (Great Licors)
