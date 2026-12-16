@@ -1,0 +1,121 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 13. Spieltag
+1. FC Köln
+11. Platz
+4
+:
+1
+3
+:
+1
+RB Leipzig
+5. Platz
+
+KOE
+
+RBL
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Moore
+Rechtsschuss, Sosa
+5'
+1
+:
+0
+Moore
+Rechtsschuss, S. El Mala
+32'
+2
+:
+0
+S. El Mala (Elfmeter)
+Rechtsschuss, Johannesson
+36'
+3
+:
+0
+3
+:
+1
+45'
++1
+Baumgartner
+Kopfball, Romulo
+Ache
+Rechtsschuss, S. El Mala
+73'
+4
+:
+1
+AUFSTELLUNG
+Zieler1,0
+Sebulonsen2,5
+Simpson-Pusey2,0
+Lochoshvili3,0
+Sosa2,5
+Krauß3,0
+Okon-Engstler2,0
+Johannesson2,5
+Maina3,0
+Moore1,5
+S. El Mala2,5
+Vandevoordt4,0
+R. Baku5,0
+Koné5,5
+Orban5,0
+Raum4,0
+El Aynaoui5,0
+Banzuzi3,5
+Baumgartner3,5
+Gruda5,0
+Romulo4,0
+Nusa4,0
+TRAINER
+Wagner
+Demichelis
+WECHSEL
+Mensah3,0
+63'
+Sosa2,5
+Ache2,0
+63'
+Johannesson2,5
+Thielmann
+76'
+Maina3,0
+M. El Mala
+76'
+S. El Mala2,5
+Yacobi
+89'
+Krauß3,0
+Reitz4,0
+63'
+Koné5,5
+Gomis
+71'
+Romulo4,0
+Nkunku
+71'
+Baumgartner3,5
+RESERVEBANK
+James (Tor), Heskey, Bülter, Waldschmidt
+Nyland (Tor), Finkgräfe, Henrichs, Klostermann, Maksimovic, Bakayoko
+KARTEN
+Krauß (4. Gelbe Karte)
+51'
+Moore (2. Gelbe Karte)
+56'
+Romulo (1. Gelbe Karte)
+30'

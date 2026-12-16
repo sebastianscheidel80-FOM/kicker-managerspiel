@@ -1,0 +1,122 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 13. Spieltag
+Hamburger SV
+14. Platz
+1
+:
+3
+0
+:
+3
+FC Schalke 04
+16. Platz
+
+HSV
+
+S04
+
+INFO
+SCHEMA
+ANALYSE
+EINZELKRITIK
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+TORE
+0
+:
+1
+10'
+Karaman
+Rechtsschuss, Katic
+0
+:
+2
+11'
+Sylla
+Rechtsschuss, Gosens
+0
+:
+3
+45'
++4
+H.-C. Hwang
+Rechtsschuss, El-Faouzi
+Bornauw
+Kopfball, Fabio Vieira
+83'
+1
+:
+3
+AUFSTELLUNG
+Heuer Fernandes3,0
+Capaldo4,0
+M. Vuskovic5,0
+Bornauw5,5
+El Ouahdi4,0
+Adeline6,0
+Möller Wolfe5,0
+Rössing-Lelesiit4,5
+Grönbaek3,5
+Fabio Vieira5,0
+Stange5,0
+Karius3,0
+Ayhan2,5
+Katic2,0
+Kurucay2,5
+V. Becker3,0
+El-Faouzi2,0
+Ljubicic2,5
+Gosens2,5
+Karaman2,5
+H.-C. Hwang2,5
+Sylla2,5
+TRAINER
+Polzin
+Muslic
+WECHSEL
+Moffi5,0
+65'
+Stange5,0
+Daka3,0
+65'
+Adeline6,0
+von Diczelski
+84'
+Rössing-Lelesiit4,5
+Sambi Lokonga
+84'
+Bornauw5,5
+Adamu3,0
+65'
+H.-C. Hwang2,5
+Bachmann
+76'
+Karaman2,5
+T. Becker
+76'
+Ljubicic2,5
+Dzeko
+76'
+Sylla2,5
+Gantenbein
+81'
+Gosens2,5
+RESERVEBANK
+Tangvik (Tor), Lemke, Nandja, Torunarigha, Jatta
+Ke. Müller (Tor), Khadr, Aouchiche, Porath
+KARTEN
+Adeline (2. Gelbe Karte)
+31'
+Capaldo (4. Gelbe Karte)
+31'
+El Ouahdi (3. Gelbe Karte)
+69'
+Ljubicic (1. Gelbe Karte)
+63'
+Dzeko (1. Gelbe Karte)
+85'

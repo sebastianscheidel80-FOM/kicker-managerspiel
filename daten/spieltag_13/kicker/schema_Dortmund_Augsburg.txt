@@ -1,0 +1,131 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 13. Spieltag
+Borussia Dortmund
+1. Platz
+4
+:
+2
+4
+:
+0
+FC Augsburg
+9. Platz
+
+BVB
+
+FCA
+
+INFO
+SCHEMA
+ANALYSE
+EINZELKRITIK
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+TORE
+Bah (Eigentor)
+Kopfball, J. Veerman
+17'
+1
+:
+0
+Fabio Silva
+Rechtsschuss
+27'
+2
+:
+0
+F. Nmecha
+Kopfball, J. Veerman
+36'
+3
+:
+0
+Guirassy
+Rechtsschuss, J. Veerman
+41'
+4
+:
+0
+4
+:
+1
+46'
+Kade
+Linksschuss
+4
+:
+2
+69'
+Rieder
+Linksschuss, Fellhauer
+AUFSTELLUNG
+A. Meyer3,0
+Gadou3,5
+Anton4,0
+N. Schlotterbeck3,0
+Ryerson4,0
+J. Veerman1,5
+Beier3,5
+Bellingham3,5
+F. Nmecha2,5
+Guirassy2,5
+Fabio Silva3,0
+Dahmen4,0
+Bah5,0
+Matsima5,5
+Brackelmann4,5
+M. Wolf4,5
+Fellhauer3,5
+Rieder3,5
+Behrens5,0
+Kade3,5
+Kömür4,5
+Ribeiro5,0
+TRAINER
+Kovac
+Baum
+WECHSEL
+Mane
+72'
+Anton4,0
+Bensebaini
+72'
+Guirassy2,5
+Chukwuemeka
+82'
+Fabio Silva3,0
+Albert
+90' +1
+Beier3,5
+Seol3,0
+46'
+Behrens5,0
+Gregoritsch4,0
+46'
+Ribeiro5,0
+Schnitzer3,0
+60'
+Matsima5,5
+Massengo
+69'
+M. Wolf4,5
+Claude-Maurice
+75'
+Kömür4,5
+RESERVEBANK
+Drewes (Tor), Kaua Prates, Riedl, Karetsas, Nwaneri
+Labrovic (Tor), Ibrahimovic, Keitel, Ogundu
+KARTEN
+Bellingham (4. Gelbe Karte)
+48'
+F. Nmecha (5. Gelbe Karte)
+83'
+M. Wolf (1. Gelbe Karte)
+58'
+Rieder (3. Gelbe Karte)
+63'

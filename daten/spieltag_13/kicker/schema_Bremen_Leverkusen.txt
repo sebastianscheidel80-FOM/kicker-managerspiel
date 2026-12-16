@@ -1,0 +1,109 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 13. Spieltag
+Werder Bremen
+7. Platz
+0
+:
+3
+0
+:
+1
+Bayer 04 Leverkusen
+2. Platz
+
+SVW
+
+B04
+
+INFO
+SCHEMA
+ANALYSE
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+0
+:
+1
+26'
+Kofane
+Rechtsschuss, Diaby
+0
+:
+2
+51'
+Moreira
+Rechtsschuss, Maza
+0
+:
+3
+88'
+Tillman
+Rechtsschuss, Aleix Garcia
+AUFSTELLUNG
+Hein3,0
+Arthur5,0
+Pieper4,0
+Friedl4,5
+Schmetgens4,5
+Reis5,0
+Regeer3,5
+Dinkci5,0
+Chuki4,5
+Grüll5,0
+Füllkrug4,0
+Flekken3,0
+Quansah2,5
+Badé3,0
+Tapsoba2,5
+Miguel3,0
+E. Fernandez2,5
+Aleix Garcia2,5
+Diaby2,0
+Maza2,0
+Moreira2,0
+Kofane2,5
+TRAINER
+Thioune
+Martinez
+WECHSEL
+Lynen4,0
+31'
+Regeer3,5
+Itten5,0
+60'
+Arthur5,0
+Njinmah
+82'
+Grüll5,0
+Wojcik
+82'
+Chuki4,5
+Tella
+66'
+Diaby2,0
+Tillman
+84'
+Maza2,0
+G. Doué
+84'
+Quansah2,5
+Culbreath
+89'
+Moreira2,0
+RESERVEBANK
+A. Schlager (Tor), Stark, Soylu, Stalmach, Erevbenagie
+Blaswich (Tor), Oermann, Vazquez, Hofmann, Schick
+KARTEN
+Friedl
+74'
+Lynen (1. Gelbe Karte)
+78'
+Aleix Garcia (4. Gelbe Karte)
+24'
+Quansah (2. Gelbe Karte)
+78'

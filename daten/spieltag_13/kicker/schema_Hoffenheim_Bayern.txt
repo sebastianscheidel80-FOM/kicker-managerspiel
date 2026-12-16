@@ -1,0 +1,125 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 13. Spieltag
+TSG Hoffenheim
+13. Platz
+3
+:
+1
+1
+:
+1
+Bayern München
+4. Platz
+
+TSG
+
+FCB
+
+INFO
+SCHEMA
+ANALYSE
+EINZELKRITIK
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+TORE
+Hlozek (Elfmeter)
+Rechtsschuss, Coufal
+19'
+1
+:
+0
+1
+:
+1
+29'
+Brown
+Linksschuss, Karl
+Hlozek
+Linksschuss, Burger
+65'
+2
+:
+1
+Asllani
+Rechtsschuss, Lemperle
+85'
+3
+:
+1
+BESONDERE VORKOMMNISSE
+
+Ulreich hält Foulelfmeter von Asllani (32.)
+
+AUFSTELLUNG
+Baumann3,0
+Coufal3,0
+Hranac3,0
+Machida2,5
+M. Rots4,0
+Avdullahu3,0
+Prass4,0
+Conté3,5
+Daghim2,0
+Asllani3,0
+Hlozek1,5
+Ulreich2,0
+Stanisic5,0
+Upamecano3,5
+Tah4,5
+H. Ito4,0
+Bischof5,0
+Pavlovic4,0
+Karl4,5
+Brown2,0
+Luis Diaz5,0
+Codjo-Evora5,0
+TRAINER
+Ilzer
+Kompany
+WECHSEL
+Burger2,5
+46'
+Prass4,0
+Wimmer2,5
+64'
+Conté3,5
+Lemperle
+78'
+Hlozek1,5
+Kramaric
+88'
+Daghim2,0
+Abraha
+88'
+Asllani3,0
+Davies4,5
+46'
+Codjo-Evora5,0
+Boey
+70'
+Stanisic5,0
+Gnabry
+71'
+H. Ito4,0
+Binder
+84'
+Karl4,5
+RESERVEBANK
+L. Philipp (Tor), Lässig, Lenz, Moerstedt
+Podar-Stiube (Tor), Kiala, M.-J. Kim, Cardozo, Sapoko Ndiaye
+KARTEN
+Avdullahu (4. Gelbe Karte)
+55'
+Lemperle (1. Gelbe Karte)
+81'
+Burger (5. Gelbe Karte)
+90' +3
+Sportdirektor Freund (1. Gelbe Karte)
+34'
+N'Galula (1. Gelbe Karte)
+90' +3

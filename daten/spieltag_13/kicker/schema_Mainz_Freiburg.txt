@@ -1,0 +1,130 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 13. Spieltag
+1. FSV Mainz 05
+12. Platz
+1
+:
+4
+1
+:
+2
+SC Freiburg
+3. Platz
+
+M05
+
+SCF
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Königsdörffer
+Linksschuss, Posch
+1'
+1
+:
+0
+1
+:
+1
+8'
+Matanovic
+Kopfball, Beste
+1
+:
+2
+35'
+Matanovic
+Rechtsschuss, Kübler
+1
+:
+3
+79'
+Beste
+Linksschuss
+1
+:
+4
+86'
+Y. Suzuki
+Rechtsschuss, Grifo
+AUFSTELLUNG
+Zentner3,5
+da Costa5,0
+Gruber4,0
+Posch4,0
+Widmer4,5
+Kai. Sano4,5
+Caci5,5
+Martel4,0
+Amiri4,5
+P. Tietz5,0
+Königsdörffer3,5
+Backhaus3,0
+Kübler2,5
+Ginter3,0
+Lienhart3,0
+Treu3,0
+M. Eggestein3,0
+Engelhardt3,0
+Beste1,5
+Höler3,5
+Y. Suzuki2,0
+Matanovic1,0
+TRAINER
+Fischer
+Schuster
+WECHSEL
+Becker4,5
+60'
+Königsdörffer3,5
+Mwene
+72'
+Widmer4,5
+Nebel
+72'
+da Costa5,0
+J.-S. Lee
+81'
+Kai. Sano4,5
+Hollerbach
+81'
+P. Tietz5,0
+Goto
+72'
+Matanovic1,0
+Rosenfelder
+82'
+Kübler2,5
+Grifo
+82'
+Höler3,5
+Irié
+90' +1
+Beste1,5
+R. Yamamoto
+90' +1
+Y. Suzuki2,0
+RESERVEBANK
+Schwolow (Tor), Bell, Kohr, Maloney
+F. Müller (Tor), Günter, Makengo, Yilmaz
+KARTEN
+Amiri (3. Gelbe Karte)
+39'
+Widmer (2. Gelbe Karte)
+42'
+Gruber (1. Gelbe Karte)
+49'
+Caci (3. Gelbe Karte)
+77'
+Lienhart (4. Gelbe Karte)
+37'

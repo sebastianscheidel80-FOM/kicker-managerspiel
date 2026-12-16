@@ -1,0 +1,118 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 13. Spieltag
+Bor. Mönchengladbach
+18. Platz
+2
+:
+2
+1
+:
+1
+Eintracht Frankfurt
+6. Platz
+
+BMG
+
+SGE
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Neuhaus
+Linksschuss
+6'
+1
+:
+0
+1
+:
+1
+36'
+Ebnoutalib
+Rechtsschuss
+Mohya
+Rechtsschuss
+67'
+2
+:
+1
+2
+:
+2
+79'
+Maluze
+Kopfball, Uzun
+AUFSTELLUNG
+Batz2,0
+Diks4,0
+Sander4,5
+Chiarodia4,0
+Scally4,5
+Uno3,0
+Neuhaus2,5
+Castrop3,5
+Honorat5,0
+Mohya2,0
+Machino4,5
+Atubolu3,0
+Knauff4,0
+Maluze3,5
+Brassier4,0
+Baum2,5
+Onyedika4,5
+Aseko4,0
+Chaibi4,0
+Uzun3,0
+Ebnoutalib3,0
+Burkardt4,5
+TRAINER
+Blessin
+Hütter
+WECHSEL
+Kleindienst3,0
+63'
+Machino4,5
+Bolin3,5
+63'
+Honorat5,0
+Ilicevic
+74'
+Onyedika4,5
+Doan
+74'
+Chaibi4,0
+RESERVEBANK
+Nicolas (Tor), Herold, Itakura, Hack, Nguefack, Stöger, Lidberg
+Kaua Santos (Tor), Chandler, Collins, Amaimouni-Echghouyab, Arrhov, M. Götze, Pimpong
+KARTEN
+Chiarodia (2. Gelbe Karte)
+43'
+Castrop (3. Gelbe Karte)
+50'
+Bolin (2. Gelbe Karte)
+85'
+Neuhaus (3. Gelbe Karte)
+90'
+Kleindienst (1. Gelbe Karte)
+90'
+Blessin (1. Gelbe Karte)
+90'
+Chaibi (2. Gelbe Karte)
+41'
+Ebnoutalib (2. Gelbe Karte)
+43'
+Brassier (2. Gelbe Karte)
+78'
+Aseko (1. Gelbe Karte)
+83'
+Knauff (2. Gelbe Karte)
+90' +3

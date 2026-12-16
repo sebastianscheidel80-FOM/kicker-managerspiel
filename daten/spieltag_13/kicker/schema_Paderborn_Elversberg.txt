@@ -1,0 +1,129 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 13. Spieltag
+SC Paderborn 07
+15. Platz
+1
+:
+4
+0
+:
+2
+SV Elversberg
+8. Platz
+
+SCP
+
+ELV
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+0
+:
+1
+43'
+L. Petkov
+Rechtsschuss
+0
+:
+2
+45'
++1
+Onyeka
+Linksschuss, Futkeu
+0
+:
+3
+49'
+Futkeu
+Rechtsschuss, L. Petkov
+0
+:
+4
+51'
+Onyeka
+Linksschuss
+Zeitler
+Rechtsschuss, ter Horst
+81'
+1
+:
+4
+AUFSTELLUNG
+Noll3,0
+Götze4,5
+Scheller3,5
+Hansen5,0
+ter Horst4,5
+Castaneda5,0
+Baack5,0
+Lippmann5,0
+Müller5,0
+Marino5,0
+S. Tigges4,5
+Kristof3,0
+Sirch3,0
+Pinckert2,5
+Rohr3,0
+La. Günther3,0
+Poreba3,0
+Keidel3,0
+L. Petkov1,5
+Onyeka1,0
+Zimmerschied3,5
+Futkeu1,5
+TRAINER
+Kettemann
+Wagner
+WECHSEL
+Ulrich6,0
+46'
+Baack5,0
+Vidovic5,0
+46'
+Müller5,0
+Zeitler3,5
+46'
+Marino5,0
+Obermair5,0
+46'
+Lippmann5,0
+Pieringer
+67'
+Hansen5,0
+Krattenmacher3,0
+58'
+Zimmerschied3,5
+Darvich3,5
+58'
+Onyeka1,0
+Mokwa
+70'
+Futkeu1,5
+Adam
+87'
+La. Günther3,0
+Condé
+87'
+L. Petkov1,5
+RESERVEBANK
+Schubert (Tor), Sticker, S. Michel, Philippe
+Boss (Tor), Gyamerah, Le Joncour, Schnellbacher
+KARTEN
+S. Tigges (1. Gelbe Karte)
+53'
+ter Horst (3. Gelbe Karte)
+83'
+Onyeka (3. Gelbe Karte)
+35'
+Keidel (4. Gelbe Karte)
+86'

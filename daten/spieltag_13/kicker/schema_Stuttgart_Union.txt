@@ -1,0 +1,118 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 13. Spieltag
+VfB Stuttgart
+10. Platz
+2
+:
+1
+1
+:
+0
+1. FC Union Berlin
+17. Platz
+
+VFB
+
+FCU
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Führich
+Rechtsschuss
+37'
+1
+:
+0
+El Khannouss
+Rechtsschuss
+65'
+2
+:
+0
+2
+:
+1
+75'
+Rothe
+Linksschuss, Aebischer
+AUFSTELLUNG
+Bredlow3,0
+Assignon3,5
+Jeltsch3,0
+Zagadou2,5
+Nartey3,0
+Karazor4,0
+Stiller3,5
+Tiago Tomas3,5
+El Khannouss2,0
+Führich2,0
+Pejcinovic5,0
+Rönnow2,5
+M. Friedrich4,5
+Querfeld4,5
+Rothe2,5
+Haberer4,0
+Aebischer4,5
+Köhn5,0
+Jeong5,0
+Schäfer4,5
+Ilic4,5
+Latte Lath4,5
+TRAINER
+Hoeneß
+Thorup
+WECHSEL
+Mittelstädt3,0
+56'
+Nartey3,0
+Leweling
+70'
+Führich2,0
+Jaquez
+70'
+Zagadou2,5
+Demirovic
+70'
+Tiago Tomas3,5
+Prömel
+90' +4
+El Khannouss2,0
+van den Bosch3,5
+41'
+Latte Lath4,5
+Burke4,0
+63'
+Ilic4,5
+Kemlein3,5
+63'
+Schäfer4,5
+Skarke
+79'
+Jeong5,0
+Burcu
+79'
+Aebischer4,5
+RESERVEBANK
+M. Funk (Tor), Stergiou, Vagnoman, Undav
+Raab (Tor), Trimmel, Güther, Ljubicic
+KARTEN
+Bredlow (1. Gelbe Karte)
+90' +3
+Köhn
+36'
+Jeong (2. Gelbe Karte)
+44'
+Skarke (3. Gelbe Karte)
+90' +1
+Rothe (2. Gelbe Karte)
+90' +2
