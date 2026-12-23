@@ -1,0 +1,104 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 14. Spieltag
+RB Leipzig
+5. Platz
+2
+:
+0
+1
+:
+0
+Borussia Dortmund
+3. Platz
+
+RBL
+
+BVB
+
+INFO
+SCHEMA
+ANALYSE
+EINZELKRITIK
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+TORE
+Nkunku
+Linksschuss, Nusa
+10'
+1
+:
+0
+Nkunku
+Rechtsschuss, Baumgartner
+81'
+2
+:
+0
+AUFSTELLUNG
+Vandevoordt3,0
+Henrichs3,5
+Orban2,5
+Lukeba2,5
+Raum2,5
+El Aynaoui3,0
+Banzuzi3,5
+Baumgartner2,5
+Gruda3,0
+Nusa2,0
+Nkunku1,5
+A. Meyer2,5
+Gadou5,0
+Anton6,0
+N. Schlotterbeck4,0
+Ryerson5,5
+Bellingham4,5
+J. Veerman4,5
+Beier4,5
+Chukwuemeka5,5
+Fabio Silva4,0
+Guirassy5,0
+TRAINER
+Demichelis
+Kovac
+WECHSEL
+Reitz
+72'
+Banzuzi3,5
+Esteve
+84'
+Lukeba2,5
+Romulo
+84'
+Nkunku1,5
+Gomis
+84'
+Nusa2,0
+Albert3,5
+62'
+Guirassy5,0
+Karetsas
+75'
+Chukwuemeka5,5
+Riedl
+84'
+Fabio Silva4,0
+Svensson
+84'
+Beier4,5
+RESERVEBANK
+Nyland (Tor), Finkgräfe, Klostermann, Koné, Bakayoko
+Drewes (Tor), Mane, dos Santos, Nwaneri
+KARTEN
+Banzuzi (3. Gelbe Karte)
+43'
+Raum (2. Gelbe Karte)
+67'
+Anton
+36'
+Ryerson
+79'

@@ -1,0 +1,89 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 14. Spieltag
+Bayern München
+4. Platz
+2
+:
+0
+1
+:
+0
+Werder Bremen
+9. Platz
+
+FCB
+
+SVW
+
+INFO
+SCHEMA
+ANALYSE
+EINZELKRITIK
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+TORE
+Luis Diaz
+Rechtsschuss, Davies
+13'
+1
+:
+0
+Upamecano
+Kopfball, Bischof
+66'
+2
+:
+0
+AUFSTELLUNG
+Urbig2,5
+Stanisic3,0
+Upamecano2,0
+M.-J. Kim2,5
+Davies2,5
+Bischof2,5
+Brown3,0
+Olise3,5
+Karl4,0
+Luis Diaz2,5
+Gnabry2,5
+Hein5,0
+Arthur5,0
+Wojcik4,5
+Pieper3,5
+Schmetgens4,0
+Reis4,0
+Lynen5,0
+Njinmah5,5
+Dinkci5,0
+Grüll4,5
+Füllkrug5,0
+TRAINER
+Kompany
+Thioune
+WECHSEL
+Codjo-Evora
+75'
+Gnabry2,5
+Sapoko Ndiaye
+81'
+Karl4,0
+H. Ito
+85'
+Davies2,5
+Erevbenagie
+68'
+Njinmah5,5
+Chuki
+86'
+Dinkci5,0
+Agu
+86'
+Arthur5,0
+RESERVEBANK
+Ulreich (Tor), Boey, Tah, Cardozo, Santos, Binder
+A. Schlager (Tor), Heitmann, Stark, Soylu, Stalmach, Itten

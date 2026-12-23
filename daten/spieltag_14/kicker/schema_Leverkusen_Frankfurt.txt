@@ -1,0 +1,123 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 14. Spieltag
+Bayer 04 Leverkusen
+1. Platz
+4
+:
+1
+1
+:
+0
+Eintracht Frankfurt
+8. Platz
+
+B04
+
+SGE
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+Moreira
+Linksschuss, Diaby
+11'
+1
+:
+0
+Schick (Elfmeter)
+Linksschuss, Schick
+83'
+2
+:
+0
+Moreira
+Rechtsschuss, Tillman
+88'
+3
+:
+0
+3
+:
+1
+90'
+Pimpong
+Rechtsschuss, Uzun
+Tella
+Rechtsschuss, Maza
+90'
++3
+4
+:
+1
+AUFSTELLUNG
+Flekken3,0
+Quansah3,5
+Tapsoba3,0
+Medina3,0
+Miguel3,5
+E. Fernandez4,0
+Aleix Garcia3,5
+Diaby3,0
+Maza3,0
+Moreira2,0
+Schick3,0
+Kaua Santos3,0
+Knauff4,0
+Maluze4,0
+Brassier3,0
+Baum5,0
+Onyedika2,5
+Aseko3,5
+Doan4,5
+Uzun3,5
+Chaibi3,5
+Burkardt4,0
+TRAINER
+Martinez
+Hütter
+WECHSEL
+Tillman
+71'
+Diaby3,0
+Kofane
+84'
+Schick3,0
+G. Doué
+89'
+Miguel3,5
+Tella
+89'
+Moreira2,0
+Kosugi
+71'
+Doan4,5
+Amaimouni-Echghouyab
+74'
+Chaibi3,5
+Ebnoutalib
+84'
+Burkardt4,0
+Pimpong
+84'
+Aseko3,5
+RESERVEBANK
+Blaswich (Tor), Badé, Vazquez, Culbreath, Hofmann
+Grahl (Tor), Collins, Arrhov, O. Höjlund, Ilicevic
+KARTEN
+E. Fernandez (4. Gelbe Karte)
+45' +2
+Doan (1. Gelbe Karte)
+56'
+Baum
+63'
+Onyedika (5. Gelbe Karte)
+81'

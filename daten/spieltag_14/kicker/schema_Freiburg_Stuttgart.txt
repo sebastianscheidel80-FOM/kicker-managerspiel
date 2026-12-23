@@ -1,0 +1,111 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 14. Spieltag
+SC Freiburg
+2. Platz
+2
+:
+1
+1
+:
+0
+VfB Stuttgart
+13. Platz
+
+SCF
+
+VFB
+
+INFO
+SCHEMA
+ANALYSE
+EINZELKRITIK
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+TORE
+Y. Suzuki
+Rechtsschuss, Kübler
+16'
+1
+:
+0
+1
+:
+1
+48'
+Mittelstädt
+Linksschuss, Führich
+Goto
+Kopfball, Engelhardt
+90'
++4
+2
+:
+1
+AUFSTELLUNG
+Backhaus3,0
+Kübler2,5
+Ginter2,5
+Lienhart2,5
+Treu3,0
+M. Eggestein2,0
+Engelhardt2,5
+Beste3,5
+Y. Suzuki2,5
+Grifo3,5
+Höler4,0
+Seimen3,0
+Assignon4,0
+Jeltsch4,5
+Jaquez4,0
+Mittelstädt2,5
+Karazor4,5
+Stiller5,0
+Tiago Tomas4,5
+El Khannouss3,0
+Führich3,0
+Demirovic4,5
+TRAINER
+Schuster
+Hoeneß
+WECHSEL
+Rosenfelder3,0
+65'
+Beste3,5
+Matanovic3,5
+65'
+Höler4,0
+Günter
+80'
+Kübler2,5
+Goto
+86'
+Y. Suzuki2,5
+Irié
+86'
+Grifo3,5
+Zagadou
+69'
+Jaquez4,0
+Undav
+69'
+Demirovic4,5
+Pejcinovic
+69'
+Tiago Tomas4,5
+Leweling
+90' +1
+Führich3,0
+Prömel
+90' +2
+El Khannouss3,0
+RESERVEBANK
+F. Müller (Tor), Makengo, Yilmaz, R. Yamamoto
+Bredlow (Tor), Stergiou, Vagnoman, Sauer
+KARTEN
+Stiller
+89'

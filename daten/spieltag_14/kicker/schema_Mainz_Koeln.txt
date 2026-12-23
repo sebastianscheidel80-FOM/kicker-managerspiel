@@ -1,0 +1,119 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 14. Spieltag
+1. FSV Mainz 05
+12. Platz
+2
+:
+2
+2
+:
+1
+1. FC Köln
+11. Platz
+
+M05
+
+KOE
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+P. Tietz
+Linksschuss, Mwene
+4'
+1
+:
+0
+Posch
+Rechtsschuss, Martel
+11'
+2
+:
+0
+2
+:
+1
+21'
+S. El Mala
+Rechtsschuss, Simpson-Pusey
+2
+:
+2
+65'
+Sebulonsen
+Rechtsschuss, Maina
+AUFSTELLUNG
+Zentner2,5
+da Costa3,0
+Gruber3,5
+Posch2,5
+Widmer4,5
+Amiri3,5
+Martel3,5
+Mwene3,5
+J.-S. Lee4,0
+Becker3,5
+P. Tietz2,5
+Zieler2,0
+Sebulonsen2,5
+Simpson-Pusey3,5
+Lochoshvili3,0
+Sosa3,0
+Krauß5,0
+Okon-Engstler2,5
+Johannesson4,0
+Moore5,0
+Ache4,0
+S. El Mala2,0
+TRAINER
+Fischer
+Wagner
+WECHSEL
+Nakuzola3,0
+26'
+Widmer4,5
+Königsdörffer
+71'
+Becker3,5
+Nebel
+71'
+J.-S. Lee4,0
+Hollerbach
+90' +2
+P. Tietz2,5
+Maina3,0
+59'
+Ache4,0
+Thielmann4,5
+59'
+Krauß5,0
+Bülter
+78'
+Moore5,0
+M. El Mala
+84'
+Thielmann
+Mensah
+84'
+Sosa3,0
+RESERVEBANK
+Schwolow (Tor), Bell, Kawasaki, Maloney, Ruoppi
+James (Tor), Kotya-Fofana, Heskey, Yacobi
+KARTEN
+Gruber (2. Gelbe Karte)
+37'
+Sebulonsen (1. Gelbe Karte)
+68'
+Thielmann (1. Gelbe Karte)
+80'
+Wagner (2. Gelbe Karte)
+90'

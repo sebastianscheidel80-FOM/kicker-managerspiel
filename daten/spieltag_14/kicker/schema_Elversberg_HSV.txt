@@ -1,0 +1,116 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 14. Spieltag
+SV Elversberg
+7. Platz
+1
+:
+1
+0
+:
+0
+Hamburger SV
+14. Platz
+
+ELV
+
+HSV
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+0
+:
+1
+49'
+Grönbaek
+Linksschuss, El Ouahdi
+Onyeka
+Rechtsschuss
+52'
+1
+:
+1
+AUFSTELLUNG
+Kristof3,0
+Sirch2,5
+Pinckert3,5
+Rohr2,0
+La. Günther3,5
+Poreba3,0
+Keidel2,0
+L. Petkov3,5
+Onyeka2,5
+Zimmerschied3,5
+Futkeu3,5
+Tangvik1,5
+Bornauw4,0
+M. Vuskovic4,0
+Torunarigha3,5
+El Ouahdi4,0
+Capaldo3,5
+Möller Wolfe4,5
+Adeline4,0
+Rössing-Lelesiit4,0
+Grönbaek3,5
+Daka5,0
+TRAINER
+Wagner
+Polzin
+WECHSEL
+Mokwa3,5
+64'
+Futkeu3,5
+Krattenmacher4,0
+64'
+Zimmerschied3,5
+Adam
+74'
+La. Günther3,5
+Darvich
+88'
+L. Petkov3,5
+Schnellbacher
+88'
+Onyeka2,5
+Moffi5,0
+65'
+Daka5,0
+Stange3,5
+65'
+Adeline4,0
+Fabio Vieira4,0
+65'
+Rössing-Lelesiit4,0
+Sambi Lokonga
+74'
+Grönbaek3,5
+Poulsen
+88'
+M. Vuskovic4,0
+RESERVEBANK
+Boss (Tor) , Le Joncour, Condé, Schmahl
+Dickes (Tor), Lemke, Nandja, Jatta
+KARTEN
+Rohr (3. Gelbe Karte)
+72'
+Boss (1. Gelbe Karte)
+90' +5
+Rössing-Lelesiit (2. Gelbe Karte)
+40'
+Möller Wolfe (2. Gelbe Karte)
+58'
+M. Vuskovic (1. Gelbe Karte)
+87'
+Stange (3. Gelbe Karte)
+90' +2
+El Ouahdi (4. Gelbe Karte)
+90' +4

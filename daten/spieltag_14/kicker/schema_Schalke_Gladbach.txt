@@ -1,0 +1,117 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 14. Spieltag
+FC Schalke 04
+16. Platz
+2
+:
+1
+1
+:
+0
+Bor. Mönchengladbach
+18. Platz
+
+S04
+
+BMG
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+H.-C. Hwang
+Linksschuss
+30'
+1
+:
+0
+1
+:
+1
+50'
+Kleindienst
+Linksschuss, Hack
+Ayhan
+Kopfball, Aouchiche
+90'
++4
+2
+:
+1
+AUFSTELLUNG
+Karius2,5
+Ayhan2,5
+Katic4,0
+Kurucay2,5
+Gantenbein4,0
+El-Faouzi3,5
+Tanaka4,5
+Ljubicic4,0
+Karaman5,0
+H.-C. Hwang3,5
+Sylla5,0
+Batz3,0
+Diks3,5
+Itakura5,5
+Chiarodia4,0
+Scally4,5
+Uno4,0
+Neuhaus5,0
+Castrop4,5
+Honorat5,0
+Mohya4,0
+Kleindienst3,0
+TRAINER
+Muslic
+Blessin
+WECHSEL
+Bachmann
+70'
+Tanaka4,5
+T. Becker
+70'
+Ljubicic4,0
+Adamu
+70'
+Sylla5,0
+Vozar
+76'
+Gantenbein4,0
+Aouchiche
+82'
+H.-C. Hwang3,5
+Hack3,0
+46'
+Honorat5,0
+Bolin3,0
+46'
+Neuhaus5,0
+Leszczynski3,0
+46'
+Itakura5,5
+Lidberg
+81'
+Kleindienst3,0
+Herold
+90' +3
+Castrop4,5
+RESERVEBANK
+Ke. Müller (Tor), Porath, Schallenberg, Dzeko
+Nicolas (Tor), Nguefack, Stöger, Machino
+KARTEN
+Gantenbein (1. Gelbe Karte)
+33'
+Ayhan (3. Gelbe Karte)
+90' +2
+Neuhaus (4. Gelbe Karte)
+17'
+Uno (4. Gelbe Karte)
+56'

@@ -1,0 +1,136 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 14. Spieltag
+1. FC Union Berlin
+17. Platz
+1
+:
+5
+0
+:
+3
+TSG Hoffenheim
+9. Platz
+
+FCU
+
+TSG
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+0
+:
+1
+7'
+Daghim
+Linksschuss, Wimmer
+0
+:
+2
+14'
+Hlozek
+Linksschuss, Asllani
+0
+:
+3
+43'
+Daghim
+Linksschuss, Asllani
+0
+:
+4
+64'
+Coufal
+Rechtsschuss
+Querfeld
+Kopfball, Burcu
+79'
+1
+:
+4
+1
+:
+5
+90'
+Lässig
+Linksschuss, Kramaric
+AUFSTELLUNG
+Rönnow4,0
+van den Bosch5,0
+Querfeld5,0
+M. Friedrich5,0
+Trimmel4,5
+Aebischer5,0
+Rothe5,0
+Jeong4,5
+Kemlein5,0
+Latte Lath5,0
+Ilic4,0
+Baumann3,0
+Coufal3,0
+Hranac2,5
+Machida3,0
+Avdullahu3,5
+M. Rots2,5
+Daghim1,5
+Conté2,5
+Wimmer2,5
+Hlozek2,0
+Asllani1,5
+TRAINER
+Thorup
+Ilzer
+WECHSEL
+Schäfer4,0
+46'
+Kemlein5,0
+Burcu3,5
+46'
+M. Friedrich5,0
+Burke4,5
+46'
+Latte Lath5,0
+Haberer
+72'
+Trimmel4,5
+Skarke
+79'
+Jeong4,5
+Lemperle
+71'
+Hlozek2,0
+Kramaric
+71'
+Asllani1,5
+Abraha
+72'
+Conté2,5
+Lässig
+78'
+Wimmer2,5
+Prass
+87'
+Coufal3,0
+RESERVEBANK
+Raab (Tor), Güther, Gray, Ljubicic
+L. Philipp (Tor), Engelns, Lenz, Moerstedt
+KARTEN
+van den Bosch (6. Gelbe Karte)
+52'
+Schäfer (2. Gelbe Karte)
+64'
+Trimmel (1. Gelbe Karte)
+69'
+Conté (1. Gelbe Karte)
+47'
+Machida (1. Gelbe Karte)
+74'

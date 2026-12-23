@@ -1,0 +1,128 @@
+BUNDESLIGA
+Spieltag
+Schema
+Bundesliga 2026/27, 14. Spieltag
+FC Augsburg
+6. Platz
+3
+:
+2
+0
+:
+1
+SC Paderborn 07
+15. Platz
+
+FCA
+
+SCP
+
+INFO
+SCHEMA
+ANALYSE
+BILDER
+TICKER
+AUFSTELLUNG
+SPIELDATEN
+DATEN-VERGLEICH
+DIREKTVERGLEICH
+TORE
+0
+:
+1
+20'
+S. Tigges
+Linksschuss, Zeitler
+Gregoritsch
+Kopfball, Claude-Maurice
+62'
+1
+:
+1
+ter Horst (Eigentor)
+Rechtsschuss, Claude-Maurice
+71'
+2
+:
+1
+Claude-Maurice
+Rechtsschuss
+75'
+3
+:
+1
+3
+:
+2
+82'
+Pieringer
+Rechtsschuss, Philippe
+AUFSTELLUNG
+Dahmen3,0
+Bah2,0
+Keitel3,0
+Brackelmann3,0
+M. Wolf3,5
+Massengo4,0
+Rieder2,5
+Behrens3,5
+Kade3,0
+Claude-Maurice1,5
+Gregoritsch2,5
+Noll3,5
+Götze3,5
+Scheller3,5
+Sticker4,0
+ter Horst4,5
+Castaneda4,5
+Baack4,0
+Obermair3,5
+Marino4,0
+Zeitler3,5
+S. Tigges2,0
+TRAINER
+Baum
+Kettemann
+WECHSEL
+Fellhauer3,0
+61'
+Massengo4,0
+Kömür
+78'
+Claude-Maurice1,5
+Seol
+78'
+M. Wolf3,5
+Ribeiro
+86'
+Gregoritsch2,5
+Gouweleeuw
+86'
+Keitel3,0
+Pieringer3,0
+40'
+S. Tigges2,0
+Batista Meier4,0
+62'
+Zeitler3,5
+Vidovic4,0
+62'
+Marino4,0
+Philippe
+78'
+Baack4,0
+Ulrich
+78'
+Sticker4,0
+RESERVEBANK
+Labrovic (Tor), Ibrahimovic, Schnitzer, Ogundu
+Schubert (Tor), M. Hoffmeier, Lippmann, Müller
+KARTEN
+Massengo (3. Gelbe Karte)
+52'
+Behrens (4. Gelbe Karte)
+85'
+Marino
+85'
+Hünemeier (1. Gelbe Karte)
+85'
